@@ -1,0 +1,151 @@
+:root{
+    --primary:#D4A13B;
+    --secondary:#D4A13B;
+    --dark:#0d0d0d;
+    --white:#ffffff;
+    --text: rgb(202, 198, 198);
+}
+
+.portfolio-hero{
+    background:#111;
+    color:white;
+    padding:130px 8%;
+}
+
+.portfolio-container{
+    max-width:700px;
+    margin:auto;
+}
+
+.portfolio-title{
+    font-size:90px;
+    font-weight:300;
+    line-height:1;
+    margin-bottom:80px;
+    color:#fff;
+}
+
+.portfolio-title span{
+    color:var(--secondary);
+    font-weight:700;
+}
+
+.portfolio-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:80px;
+}
+
+.portfolio-left{
+    width:30%;
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.small-title{
+    color:var(--secondary);
+    font-size:18px;
+    font-weight:600;
+    white-space:nowrap;
+    letter-spacing:1px;
+}
+
+.line{
+    width:140px;
+    height:1px;
+    background:#D4A13B!important;
+}
+
+
+.portfolio-right{
+    width:70%;
+}
+
+.portfolio-right p{
+    font-size:22px;
+    line-height:1.7;
+    color: rgb(202, 198, 198);
+}
+
+.portfolio-right strong{
+    color:#D4A13B;
+}
+
+@media(max-width:1200px){
+
+    .portfolio-title{
+        font-size:90px;
+    }
+
+    .portfolio-right p{
+        font-size:22px;
+    }
+
+}
+
+@media(max-width:992px){
+
+    .portfolio-content{
+        flex-direction:column;
+        gap:50px;
+    }
+
+    .portfolio-left,
+    .portfolio-right{
+        width:100%;
+    }
+
+    .portfolio-title{
+        font-size:70px;
+    }
+
+    .portfolio-right p{
+        max-width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .portfolio-hero{
+        padding:90px 25px;
+    }
+
+    .portfolio-title{
+        font-size:52px;
+        margin-bottom:50px;
+    }
+
+    .portfolio-left{
+        gap:18px;
+    }
+
+    .line{
+        width:90px;
+    }
+
+    .portfolio-right p{
+        font-size:18px;
+        line-height:1.8;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .portfolio-title{
+        font-size:42px;
+    }
+
+    .small-title{
+        font-size:15px;
+    }
+
+    .portfolio-right p{
+        font-size:16px;
+    }
+
+}
+

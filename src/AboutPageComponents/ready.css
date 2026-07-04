@@ -1,0 +1,149 @@
+.ready-section{
+    position: relative;
+    padding: 120px 0;
+    overflow: hidden;
+    background: #0f0f0f60;
+}
+
+.ready-overlay{
+    position: absolute;
+    inset: 0;
+
+    background:
+    linear-gradient(rgba(15,15,15,.82),
+    rgba(15,15,15,.82)),
+    url("src/assets/HomePage-Images/h1.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.ready-content{
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    color: #fff;
+}
+
+.ready-icon{
+    width: 90px;
+    height: 90px;
+    margin: auto;
+    border-radius: 50%;
+
+    /* Gold Gradient */
+    background: linear-gradient(135deg,#D4A13B,#BF8D2A);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 34px;
+    color: #fff;
+
+    margin-bottom: 35px;
+
+    box-shadow: 0 15px 35px rgba(212,161,59,.35);
+}
+
+.ready-content h2{
+    font-size: 58px;
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+.ready-content p{
+    font-size: 20px;
+    line-height: 1.9;
+    color: #e7e7e7;
+    max-width: 760px;
+    margin: auto;
+}
+
+.ready-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+/* Primary Button */
+.contact-btn{
+    background: linear-gradient(135deg,#D4A13B,#BF8D2A);
+    border: none;
+    color: #fff;
+    padding: 16px 40px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: .4s;
+    cursor: pointer;
+}
+
+.contact-btn:hover{
+    background: #fff;
+    color: #BF8D2A;
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(212,161,59,.35);
+}
+
+/* Secondary Button */
+.call-btn{
+    background: transparent;
+    border: 2px solid #D4A13B;
+    color: #D4A13B;
+    padding: 16px 40px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: .4s;
+    cursor: pointer;
+}
+
+.call-btn:hover{
+    background: #D4A13B;
+    border-color: #D4A13B;
+    color: #fff;
+}
+
+@media(max-width:992px){
+
+    .ready-content h2{
+        font-size: 42px;
+    }
+
+    .ready-content p{
+        font-size: 18px;
+    }
+}
+
+@media(max-width:768px){
+
+    .ready-section{
+        padding: 80px 20px;
+    }
+
+    .ready-content h2{
+        font-size: 34px;
+    }
+
+    .ready-content p{
+        font-size: 16px;
+    }
+
+    .ready-buttons{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-btn,
+    .call-btn{
+        width: 100%;
+        max-width: 320px;
+    }
+}

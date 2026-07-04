@@ -1,0 +1,214 @@
+.home-collaboration {
+  position: relative;
+  padding: 100px 0;
+  background: darkgray;
+  overflow: hidden;
+}
+
+/* Dark Overlay */
+
+.home-collaboration::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.88);
+}
+
+.home-collaboration .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* ================= HEADING ================= */
+
+.collaboration-heading {
+  margin-bottom: 70px;
+}
+
+.collaboration-badge {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 1px solid rgba(212, 162, 76, 0.5);
+  border-radius: 40px;
+  background: transparent;
+  color: #d4a24c;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.collaboration-title {
+  font-size: 62px;
+  font-weight: 700;
+  color: #fff;
+  font-family: "Playfair Display", serif;
+}
+
+.collaboration-title span {
+  color: #d4a24c;
+}
+
+.collaboration-subtitle {
+  color: #c5c5c5;
+  font-size: 18px;
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+/* ================= CARDS ================= */
+
+.collaboration-card {
+  position: relative;
+  background: rgba(10, 10, 10, 0.88);
+  border: 2px solid rgba(212, 162, 76, 0.25);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: 0.4s ease;
+  height: 100%;
+  backdrop-filter: blur(10px);
+}
+
+.collaboration-card:hover {
+  transform: translateY(-12px);
+  border-color: #d4a24c;
+  box-shadow: 0 15px 35px rgba(212, 162, 76, 0.15);
+}
+
+.collaboration-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  opacity: 0.75;
+}
+
+.collaboration-content {
+  position: relative;
+  padding: 50px 25px 40px;
+}
+
+.collaboration-icon {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: #111;
+  color: #d4a24c;
+  font-size: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: absolute;
+  top: -48px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  border: 2px solid #d4a24c;
+  box-shadow: none;
+}
+
+.collaboration-content h3 {
+  color: #fff;
+  text-align: center;
+  font-size: 30px;
+  font-weight: 700;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 15px;
+}
+
+.collaboration-line {
+  width: 70px;
+  height: 3px;
+  background: #d4a24c;
+  margin: 0 auto 20px;
+}
+
+.collaboration-content ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.collaboration-content ul li {
+  color: #cfcfcf;
+  margin-bottom: 22px;
+  position: relative;
+  padding-left: 22px;
+  line-height: 1.4;
+  font-size: 17px;
+}
+
+.collaboration-content ul li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  top: -2px;
+  color: #d4a24c;
+  font-size: 22px;
+}
+
+.collaboration-arrow {
+  position: absolute;
+  right: 15px;
+  bottom: 13px;
+
+  width: 40px;
+  height: 40px;
+
+  border: 1px solid #d4a24c;
+  border-radius: 50%;
+
+  background: transparent;
+  color: #d4a24c;
+  font-size: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.3s ease;
+}
+
+.collaboration-arrow:hover {
+  background: #d4a24c;
+  color: #111;
+  transform: rotate(-45deg);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+  .collaboration-title {
+    font-size: 42px;
+  }
+
+  .collaboration-content h3 {
+    font-size: 30px;
+  }
+
+  .collaboration-content {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .home-collaboration {
+    padding: 70px 15px;
+  }
+
+  .collaboration-title {
+    font-size: 32px;
+  }
+
+  .collaboration-subtitle {
+    font-size: 15px;
+  }
+
+  .collaboration-image {
+    height: 200px;
+  }
+
+  .collaboration-content {
+    padding: 75px 25px 35px;
+  }
+}

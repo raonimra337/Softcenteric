@@ -1,0 +1,283 @@
+:root{
+    --primary:#141414;
+    --gold:#D4A13B;
+    --gold2:#BF8D2A;
+    --bg:#F8F9FC;
+    --card:#FFFFFF;
+    --text:#5B5B5B;
+}
+
+/* ===========================
+   SECTION
+=========================== */
+
+.portfolio-slider-section{
+    width:100%;
+    padding:120px 8%;
+    background:#f8f6f3;
+    display:grid;
+    grid-template-columns:30% 70%;
+    gap:60px;
+    align-items:center;
+}
+
+/* LEFT SIDE */
+
+.slider-left{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.slider-left h2{
+    font-size: 52px;
+    line-height:1.1;
+    color:var(--gold);
+    font-weight:800;
+    margin-bottom:35px;
+}
+
+/* CUSTOM NAVIGATION */
+
+.slider-navigation{
+    display:flex;
+    gap:16px;
+    align-items:center;
+}
+
+.slider-btn{
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    border:2px solid var(--gold);
+    background:#fff;
+    color:var(--gold);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    font-size:22px;
+    transition:.35s ease;
+}
+
+.slider-btn:hover{
+    background:var(--gold);
+    color:#fff;
+    transform:translateY(-3px);
+}
+
+.slider-btn.gold{
+    background:var(--gold);
+    color:#fff;
+}
+
+.slider-btn.gold:hover{
+    background:var(--gold2);
+}
+
+/* ===========================
+   RIGHT SIDE
+=========================== */
+
+.slider-right{
+    overflow:hidden;
+}
+
+.swiper{
+    padding: 10px 25px;
+    border-radius: 30px;
+}
+
+.swiper-slide{
+    display:flex;
+    height:auto;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.project-card{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    background:#fff;
+    border:2px solid var(--gold);
+    border-radius:22px;
+    padding:30px;
+    transition:.35s;
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 45px rgba(212,161,59,.18);
+}
+
+.project-card h3{
+    color:#333;
+    font-size:30px;
+    font-weight:700;
+    line-height:1.3;
+    margin-bottom:18px;
+}
+
+.project-card p{
+    color:var(--text);
+    font-size:17px;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+/* ===========================
+   TAGS
+=========================== */
+
+.tech-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:30px;
+}
+
+.tech-tags span{
+    padding:9px 18px;
+    border-radius:50px;
+    border:1.5px solid var(--gold);
+    background:#fffdf8;
+    color:#333;
+    font-size:14px;
+    transition:.3s;
+}
+
+.tech-tags span:hover{
+    background:var(--gold);
+    color:#fff;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.project-card button{
+    margin-top:auto;
+    width:max-content;
+    padding:14px 28px;
+    background:var(--gold);
+    color:#fff;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.project-card button:hover{
+    background:var(--gold2);
+    transform:translateY(-2px);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:1200px){
+
+    .portfolio-slider-section{
+        grid-template-columns:35% 65%;
+        gap:40px;
+    }
+
+    .slider-left h2{
+        font-size:56px;
+    }
+
+    .project-card h3{
+        font-size:26px;
+    }
+
+}
+
+@media(max-width:992px){
+
+    .portfolio-slider-section{
+        grid-template-columns:1fr;
+        gap:50px;
+        padding:90px 40px;
+    }
+
+    .slider-left{
+        text-align:center;
+        align-items:center;
+    }
+
+    .slider-navigation{
+        justify-content:center;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .portfolio-slider-section{
+        padding:80px 20px;
+    }
+
+    .slider-left h2{
+        font-size:44px;
+    }
+
+    .project-card{
+        padding:24px;
+    }
+
+    .project-card h3{
+        font-size:24px;
+    }
+
+    .project-card p{
+        font-size:15px;
+    }
+
+    .slider-btn{
+        width:50px;
+        height:50px;
+        font-size:18px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .slider-left h2{
+        font-size:36px;
+    }
+
+    .project-card{
+        padding:20px;
+    }
+
+    .project-card h3{
+        font-size:20px;
+    }
+
+    .project-card p{
+        font-size:14px;
+    }
+
+    .tech-tags span{
+        font-size:12px;
+        padding:7px 14px;
+    }
+
+    .project-card button{
+        width:100%;
+        text-align:center;
+    }
+
+    .slider-btn{
+        width:46px;
+        height:46px;
+    }
+}

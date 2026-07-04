@@ -1,0 +1,141 @@
+import "./contact.css";
+
+function ContactPage() {
+  const offices = [
+    {
+      country: "Pakistan",
+      address: "Lahore, Pakistan",
+      phone: "+92 42 99031000",
+      icon: "src/assets/location-icons/pakistan.png",
+    },
+    // {
+    //   country: "UAE",
+    //   address: "Dubai, United Arab Emirates",
+    //   phone: "+971 55 1234567",
+    //   icon: "src/assets/location-icons/uae.png",
+    // },
+    // {
+    //   country: "Saudi Arabia",
+    //   address: "Riyadh, Saudi Arabia",
+    //   phone: "+966 50 1234567",
+    //   icon: "src/assets/location-icons/saudi.png",
+    // },
+  ];
+
+  return (
+    <section className="contact-page">
+
+      {/* Hero Section */}
+      <section className="contact-hero">
+        <div className="container">
+          <div className="row align-items-center">
+
+            {/* Left */}
+            <div className="col-lg-5">
+              <span className="contact-badge">
+                GET IN TOUCH
+              </span>
+
+              <h1>
+                Let's Build Something
+                <span> Amazing Together</span>
+              </h1>
+
+              <p>
+                Have an idea or project? Reach out to SoftCenteric and
+                let's transform your vision into scalable digital solutions.
+              </p>
+
+              {/* <button className="download-btn">
+                Download Brochure
+              </button> */}
+            </div>
+
+            {/* Right */}
+            <div className="col-lg-7">
+              <form className="contact-form">
+
+                <div className="row">
+                  <div className="col-md-6">
+                    <input type="text" placeholder="Full Name" />
+                  </div>
+
+                  <div className="col-md-6">
+                    <input type="email" placeholder="Email Address" />
+                  </div>
+
+                  <div className="col-md-6">
+                    <input type="text" placeholder="Phone Number" />
+                  </div>
+
+                  <div className="col-md-6">
+                    <input type="text" placeholder="Subject" />
+                  </div>
+
+                  <div className="col-12">
+                    <textarea
+                      rows="5"
+                      placeholder="Your Message"
+                    ></textarea>
+                  </div>
+                </div>
+
+                <button className="submit-btn">
+                  Send Message
+                </button>
+
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      {/* Locations */}
+      <section className="locations-section">
+        <div className="container">
+
+          <div className="section-title">
+            <h2>Our Global Offices</h2>
+            <p>
+              Serving clients worldwide with innovation and excellence.
+            </p>
+          </div>
+
+          <div className="row justify-content-center">
+
+            {offices.map((office, index) => (
+              <div className="col-lg-6 col-md-6 mb-4" key={index}>
+                <div className="office-card">
+
+                  <img src={office.icon} alt="" />
+
+                  <h4>{office.country}</h4>
+
+                  <p>{office.address}</p>
+
+                  <span>{office.phone}</span>
+
+                </div>
+              </div>
+            ))}
+
+          </div>
+        </div>
+      </section>
+
+      {/* Map */}
+      <section className="map-section">
+        <iframe
+          title="map"
+          src="https://www.google.com/maps/embed?pb=!1m18..."
+          allowFullScreen=""
+          loading="lazy"
+        ></iframe>
+      </section>
+
+    </section>
+  );
+}
+
+export default ContactPage;

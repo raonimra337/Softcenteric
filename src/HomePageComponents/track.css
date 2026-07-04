@@ -1,0 +1,115 @@
+/* TRACK RECORD SECTION */
+
+.track-section {
+  position: relative;
+  padding: 100px 0;
+  background: url("src/assets/HomePage-Images/c2.jpg") center/cover no-repeat;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Dark Overlay */
+.track-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.78);
+}
+
+.track-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Heading */
+
+.track-heading {
+  margin-bottom: 70px;
+}
+
+.track-badge {
+  display: inline-block;
+  color: #d4a24c;
+  border: 1px solid rgba(212, 162, 76, 0.4);
+  padding: 8px 22px;
+  border-radius: 30px;
+  font-size: 14px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.track-heading h2 {
+  color: #fff;
+  font-size: 58px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: "Playfair Display", serif;
+}
+
+.track-heading p {
+  color: #bdbdbd;
+  font-size: 18px;
+  max-width: 650px;
+  margin: auto;
+}
+
+/* Cards */
+
+.track-card {
+  background: rgba(15, 15, 15, 0.6);
+  border: 1px solid rgba(212, 162, 76, 0.25);
+  border-radius: 12px;
+  padding: 50px 20px;
+  text-align: center;
+  backdrop-filter: blur(8px);
+  transition: 0.4s ease;
+  height: 100%;
+}
+
+.track-card:hover {
+  transform: translateY(-10px);
+  border-color: #d4a24c;
+  box-shadow: 0 10px 30px rgba(212, 162, 76, 0.2);
+}
+
+.track-icon {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 25px;
+  border: 1px solid rgba(212, 162, 76, 0.5);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d4a24c;
+  font-size: 34px;
+}
+
+.track-card h3 {
+  color: #fff;
+  font-size: 55px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-family: "Playfair Display", serif;
+}
+
+.track-card p {
+  color: #d4a24c;
+  font-size: 20px;
+  margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+  .track-heading h2 {
+    font-size: 40px;
+  }
+
+  .track-card {
+    padding: 40px 15px;
+  }
+
+  .track-card h3 {
+    font-size: 42px;
+  }
+}

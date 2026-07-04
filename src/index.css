@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background: #0b0b0b;
+}
+
+:root {
+  --gold: #c89a42;
+  --dark: #0b0b0b;
+  --white: #ffffff;
+  --text: rgba(255,255,255,0.8);
+}

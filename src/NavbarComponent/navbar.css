@@ -1,0 +1,162 @@
+
+/*NAVBAR*/
+
+.site-header .navbar {
+  padding: 18px 0;
+  background: rgba(0, 0, 0, 0.15) !important;
+  backdrop-filter: blur(15px);
+  transition: all 0.4s ease;
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #fff !important;
+}
+
+.navbar-brand img {
+  width: 42px;
+}
+
+/* Nav Links */
+
+.nav-link {
+  color: rgba(255,255,255,0.85) !important;
+  font-size: 17px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #c89a42 !important;
+}
+
+.nav-anim {
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.nav-anim::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+
+  width: 0;
+  height: 2px;
+
+  background: #c89a42;
+  transition: 0.4s ease;
+}
+
+.nav-anim:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+/* Contact Button */
+
+.btn-contact {
+  background: #c89a42;
+  color: #fff !important;
+  border-radius: 50px;
+  padding: 12px 30px;
+  border: 1px solid #c89a42;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all .4s ease;
+}
+
+.btn-contact:hover {
+  background: transparent;
+  color: #c89a42 !important;
+}
+
+/* Toggle */
+
+.toggle-anim {
+  border: none;
+  box-shadow: 0 0 15px rgba(200,154,66,.25);
+  transition: .5s ease;
+}
+
+.toggle-anim:hover {
+  transform: rotate(90deg);
+  transition: .5s ease;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+/* Mobile Menu */
+.offcanvas-start {
+  height: 100dvh !important;
+}
+
+.offcanvas-header {
+  border-bottom: 1px solid rgba(200,154,66,.15);
+}
+
+.offcanvas .nav-link {
+  color: #fff !important;
+  font-size: 18px;
+  padding: 14px 0;
+}
+
+.offcanvas .nav-link:hover {
+  color: #c89a42 !important;
+}
+
+/* Animation */
+
+.nav-stagger .nav-item {
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: slideIn .5s ease forwards;
+}
+
+.nav-stagger .nav-item:nth-child(1) {
+  animation-delay: .1s;
+}
+
+.nav-stagger .nav-item:nth-child(2) {
+  animation-delay: .2s;
+}
+
+.nav-stagger .nav-item:nth-child(3) {
+  animation-delay: .3s;
+}
+
+.nav-stagger .nav-item:nth-child(4) {
+  animation-delay: .4s;
+}
+
+.nav-stagger .nav-item:nth-child(5) {
+  animation-delay: .5s;
+}
+
+.nav-stagger .nav-item:nth-child(6) {
+  animation-delay: .6s;
+}
+
+.nav-stagger .nav-item:nth-child(7) {
+  animation-delay: .7s;
+}
+
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+  .btn-contact {
+    width: 100%!important;
+    text-align: center;
+    margin-top: 5%!important;
+  }
+}

@@ -1,0 +1,171 @@
+.home-impact {
+  background: linear-gradient(180deg, #f8f6f1 0%, #ffffff 100%);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-impact::before {
+  content: "";
+  position: absolute;
+  top: -150px;
+  left: -120px;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: rgba(201, 156, 73, 0.08);
+  filter: blur(100px);
+}
+
+.home-impact::after {
+  content: "";
+  position: absolute;
+  bottom: -150px;
+  right: -120px;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: rgba(201, 156, 73, 0.06);
+  filter: blur(100px);
+}
+
+/* Heading */
+
+.impact-badge {
+  display: inline-block;
+  padding: 10px 28px;
+  border-radius: 40px;
+  border: 1px solid rgba(201, 156, 73, 0.4);
+  color: #c99c49;
+  background: rgba(201, 156, 73, 0.08);
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.impact-title {
+  font-size: 52px;
+  font-weight: 800;
+  color: #222;
+  margin-top: 25px;
+  margin-bottom: 20px;
+}
+
+.impact-title span {
+  color: #c99c49;
+}
+
+.impact-desc {
+  max-width: 700px;
+  color: #666;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* Cards */
+
+.impact-card {
+  background: #fff;
+  border-radius: 25px;
+  overflow: hidden;
+  border: 1px solid rgba(201, 156, 73, 0.2);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.05);
+  transition: 0.4s;
+  height: 100%;
+}
+
+.impact-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 45px rgba(201, 156, 73, 0.15);
+}
+
+.impact-image {
+  overflow: hidden;
+}
+
+.impact-image img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.impact-card:hover .impact-image img {
+  transform: scale(1.08);
+}
+
+.impact-content {
+  padding: 30px;
+}
+
+.impact-content h4 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.impact-line {
+  width: 70px;
+  height: 3px;
+  background: #c99c49;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.impact-content p {
+  color: #666;
+  line-height: 1.9;
+}
+
+.impact-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.impact-tags span {
+  padding: 8px 18px;
+  border-radius: 30px;
+  background: rgba(201, 156, 73, 0.08);
+  color: #c99c49;
+  border: 1px solid rgba(201, 156, 73, 0.2);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+
+  .home-impact {
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  .impact-title {
+    font-size: 36px;
+  }
+
+  .impact-desc {
+    font-size: 16px;
+  }
+
+  .impact-content h4 {
+    font-size: 22px;
+  }
+
+  .impact-line {
+    margin: 0 auto 20px;
+  }
+
+  .impact-tags {
+    justify-content: center;
+  }
+
+  .impact-image img {
+    height: 220px;
+  }
+}
