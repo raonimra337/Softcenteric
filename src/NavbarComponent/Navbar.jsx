@@ -87,7 +87,7 @@ function Navbar() {
                     <li>
                       <Link
                         className="dropdown-item nav-anim"
-                        to="/"
+                        to="/services/software-development"
                       >                        
                         SOFTWARE DEVELOPMENT
                       </Link>
@@ -96,7 +96,7 @@ function Navbar() {
                     <li>
                       <Link
                       className="dropdown-item nav-anim"
-                      to="/"
+                      to="/services/product-development"
                       >
                         PRODUCT DEVELOPMENT
                       </Link>
@@ -105,7 +105,7 @@ function Navbar() {
                     <li>
                       <Link
                         className="dropdown-item nav-anim"
-                        to="/"
+                        to="/services/digital-marketing"
                       >
                         DIGITAL MARKETING
                       </Link>
@@ -114,7 +114,7 @@ function Navbar() {
                     <li>
                       <Link
                         className="dropdown-item nav-anim"
-                        to="/"
+                        to="/services/ui-ux-design"
                       >
                         UI/UX DESIGN
                       </Link>
@@ -123,7 +123,7 @@ function Navbar() {
                     <li>
                       <Link
                         className="dropdown-item nav-anim"
-                        to="/"
+                        to="/services/quality-assurance"
                       >
                         QUALITY ASSURANCE
                       </Link>
@@ -132,7 +132,7 @@ function Navbar() {
                     <li>
                       <Link
                         className="dropdown-item nav-anim"
-                        to="/"
+                        to="/services/cloud-solutions"
                       >
                         CLOUD SOLUTIONS
                       </Link>
