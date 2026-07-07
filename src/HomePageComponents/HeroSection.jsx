@@ -46,13 +46,13 @@ function Home() {
 
         <div className ="buttons">
           <Link to="/" className="m-2">
-            <button className="btn1 rounded-5 border-0 p-2 ps-3 pe-3 fw-bold">
+            <button className="btn1 rounded-5 border-0 p-3 ps-4 pe-4 fw-bold">
               Start Your Project
             </button>
           </Link>
 
           <Link to="/" className="m-2">
-            <button className="btn2 rounded-5 border p-2 bg-transparent text-white ps-4 pe-4 fw-bold">
+            <button className="btn2 rounded-5 border p-3 bg-transparent text-white ps-5 pe-5 fw-bold">
               See Our Work
             </button>
           </Link>

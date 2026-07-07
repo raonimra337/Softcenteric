@@ -89,6 +89,46 @@
   border: none;
 }
 
+/* Portfolio Dropdown */
+
+.dropdown-menu {
+    background: #1b1b1b!important;
+    border: 1px solid rgba(200,154,66,.2)!important;
+    border-radius: 16px!important;
+    padding: 10px!important;
+    min-width: 280px!important;
+    margin-top: 12px!important;
+    padding-bottom: 8px!important;
+}
+
+.dropdown-item {
+    color: #fff!important;
+    padding: 14px 20px!important;
+    transition: .3s!important;
+    font-size: 18px;
+}
+
+.dropdown-item:hover {
+   background-color: #1b1b1b!important;
+    color: #c89a42!important;
+}
+
+.dropdown-toggle::after {
+    display: none;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-toggle svg {
+    transition: .3s;
+}
+
+.dropdown:hover .dropdown-toggle svg {
+    transform: rotate(180deg);
+}
+
 /* Mobile Menu */
 .offcanvas-start {
   height: 100dvh !important;
