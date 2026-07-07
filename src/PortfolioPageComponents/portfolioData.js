@@ -5,7 +5,7 @@ const portfolioData = [
   category: "AI & Machine Learning",
   description:
     "AI-powered learning system with multilingual chat, notes, and flashcards.",
-  image: "/images/scholarme.png",
+  image: "src/assets/portfolio-images/AI Education Platform.jpeg",
   tech: ["Python", "FastAPI", "React", "OpenAI", "AWS"],
 },
 
@@ -64,7 +64,7 @@ const portfolioData = [
   category: "Computer Vision",
   description:
     "Real-time face detection and recognition system built using OpenCV and Python.",
-  image: "/images/facial-recognition.png",
+  image: "src/assets/portfolio-images/Computer Vision.jpeg",
   tech: ["Python", "OpenCV"],
 },
 
