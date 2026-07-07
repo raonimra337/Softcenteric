@@ -5,7 +5,7 @@ import './navbar.css';
 function Navbar() {
   return (
     <section className="site-header">
-      <nav className="navbar navbar-expand-lg navbar-dark bg-transparent py-0 fixed-top">
+      <nav className="navbar navbar-expand-lg navbar-dark bg-transparent py-lg-0 fixed-top">
         <div className="container">
 
           {/* LOGO LEFT */}
@@ -32,7 +32,7 @@ function Navbar() {
           </button>
 
           {/* OFFCANVAS */}
-          <div className="offcanvas offcanvas-start text-white" id="sidebar">
+          <div className="offcanvas offcanvas-start bg-dark text-white" id="sidebar">
             <div className="offcanvas-header">
               <Link
                 to="/"
