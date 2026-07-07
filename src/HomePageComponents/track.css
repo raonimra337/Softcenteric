@@ -3,7 +3,6 @@
 .track-section {
   position: relative;
   padding: 100px 0;
-  background: url("src/assets/HomePage-Images/c2.jpg") center/cover no-repeat;
   min-height: 100vh;
   overflow: hidden;
 }
@@ -23,7 +22,7 @@
 /* Heading */
 
 .track-heading {
-  margin-bottom: 70px;
+  margin-bottom: 50px;
 }
 
 .track-badge {
@@ -58,7 +57,7 @@
   background: rgba(15, 15, 15, 0.6);
   border: 1px solid rgba(212, 162, 76, 0.25);
   border-radius: 12px;
-  padding: 50px 20px;
+  padding: 30px 20px;
   text-align: center;
   backdrop-filter: blur(8px);
   transition: 0.4s ease;

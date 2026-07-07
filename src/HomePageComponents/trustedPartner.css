@@ -117,12 +117,20 @@
   flex-wrap: wrap;
 }
 
+
 .primary-btn {
   background: linear-gradient(45deg,#d4a24c,#b8860b);
   color: white;
   border: none;
   padding: 16px 35px;
   border-radius: 50px;
+  transition: 0.4s ease;
+  font-weight: 700;
+}
+.primary-btn:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(212, 162, 76, 0.2);
+  
 }
 
 .secondary-btn {
@@ -131,4 +139,13 @@
   color: #c9952f;
   padding: 16px 35px;
   border-radius: 50px;
+  transition: 0.4s ease;
+  font-weight: 700;
+}
+
+.secondary-btn:hover{
+   transform: translateY(-10px);
+  background-color: #d4982f!important;
+  color: #f8f9fc;
+  box-shadow: 0 10px 30px rgba(212, 162, 76, 0.2);
 }
