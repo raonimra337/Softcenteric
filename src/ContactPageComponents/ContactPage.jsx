@@ -139,7 +139,7 @@ function ContactPage() {
         </div>
       </section>
 
-      {/* Offices */}
+      {/* Locations */}
       <section className="locations-section">
         <div className="container">
 
@@ -151,11 +151,12 @@ function ContactPage() {
           </div>
 
           <div className="row justify-content-center">
+
             {offices.map((office, index) => (
               <div className="col-lg-6 col-md-6 mb-4" key={index}>
                 <div className="office-card">
 
-                  <img src={office.icon} alt={office.country} />
+                  <img src={office.icon} alt="" />
 
                   <h4>{office.country}</h4>
 
@@ -166,8 +167,8 @@ function ContactPage() {
                 </div>
               </div>
             ))}
-          </div>
 
+          </div>
         </div>
       </section>
 
