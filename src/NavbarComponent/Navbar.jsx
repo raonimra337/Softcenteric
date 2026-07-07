@@ -144,16 +144,6 @@ function Navbar() {
 
                 <li className="nav-item">
                   <Link
-                    to="/technologies"
-                    className="nav-link text-white nav-anim"
-                    data-bs-dismiss="offcanvas"
-                  >
-                    Technologies
-                  </Link>
-                </li>
-
-                <li className="nav-item">
-                  <Link
                     to="/industries"
                     className="nav-link text-white nav-anim"
                     data-bs-dismiss="offcanvas"
