@@ -164,7 +164,7 @@ const portfolioData = [
   category: "Full Stack Web Apps",
   description:
     "Data insights platform featuring interactive charts, analytics dashboards, and powerful data visualization.",
-  image: "src/assets/portfolio-images/web6.pngg",
+  image: "src/assets/portfolio-images/web6.png",
   tech: ["Next.js", "D3.js", "PostgreSQL"],
 },
 
@@ -194,7 +194,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Vehicle rental platform that verifies drivers using MOT, insurance, and licensing before booking.",
-  image: "/images/pco-car.png",
+  image: "src/assets/portfolio-images/Computer Vision.jpeg",
   tech: ["React", "Laravel", "MySQL"],
 },
 
@@ -204,7 +204,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "HRMS platform for payroll, attendance, recruitment, employee management, and performance tracking.",
-  image: "/images/365care-hrms.png",
+  image: "src/assets/portfolio-images/ui4.png",
   tech: ["React", "Laravel", "MySQL"],
 },
 
@@ -214,7 +214,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Online event booking platform supporting individual, corporate, and multi-participant registrations.",
-  image: "/images/bogathon.png",
+  image: "src/assets/portfolio-images/web4.png",
   tech: ["React", "Node.js", "MongoDB"],
 },
 
@@ -224,7 +224,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Luxury yacht and boat booking platform with flexible packages, scheduling, and secure payments.",
-  image: "/images/luxury-charter.png",
+  image: "src/assets/portfolio-images/ui1.png",
   tech: ["React", "Laravel", "Stripe"],
 },
 
@@ -234,7 +234,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Modern invoicing and billing platform supporting multiple payment gateways and financial reporting.",
-  image: "/images/finnigo.png",
+  image: "src/assets/portfolio-images/web6.png",
   tech: ["React", "Node.js", "PostgreSQL"],
 },
 
@@ -244,7 +244,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Pet care management platform for grooming, veterinary appointments, training, and scheduling.",
-  image: "/images/mydogcare.png",
+  image: "src/assets/portfolio-images/hardware1.png",
   tech: ["React", "Node.js", "MongoDB"],
 },
 
@@ -254,7 +254,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Corporate website with product management, company profile, and inquiry management system.",
-  image: "/images/dubai-blocks-llc.png",
+  image: "src/assets/HomePage-Images/c1.jpg",
   tech: ["React", "Node.js", "MySQL"],
 },
 
@@ -264,7 +264,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Digital platform supporting governments and non-profit organizations with economic development solutions.",
-  image: "/images/restart-partners.png",
+  image: "src/assets/HomePage-Images/c2.jpg",
   tech: ["React", "Laravel", "PostgreSQL"],
 },
 
@@ -274,7 +274,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "CMS platform for course management, e-learning, student enrollment, and online payment processing.",
-  image: "/images/axipro.png",
+  image: "src/assets/HomePage-Images/saas.png",
   tech: ["React", "Laravel", "Stripe"],
 },
 
@@ -284,7 +284,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Business automation platform offering ERP, CRM, AI-powered workflows, and enterprise management solutions.",
-  image: "/images/plenum-tech.png",
+  image: "src/assets/HomePage-Images/c3.jpg",
   tech: ["React", "Node.js", "AI"],
 },
 
@@ -294,7 +294,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Property maintenance planning platform with budgeting, scheduling, and asset management tools.",
-  image: "/images/janus.png",
+  image: "src/assets/HomePage-Images/c2.jpg",
   tech: ["React", "Laravel", "PostgreSQL"],
 },
 
@@ -304,7 +304,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Life insurance platform with premium calculators, policy management, and claim tracking.",
-  image: "/images/coverlife.png",
+  image: "src/assets/HomePage-Images/retail.webp",
   tech: ["React", "Node.js", "MySQL"],
 },
 
@@ -314,7 +314,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Freelancing marketplace with bidding, milestones, escrow payments, contracts, and project management.",
-  image: "/images/quick-lancer.png",
+  image: "src/assets/HomePage-Images/c3.jpg",
   tech: ["React", "Node.js", "MongoDB"],
 },
 
@@ -324,7 +324,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Resort reservation platform enabling guests to browse, book, and manage luxury accommodations.",
-  image: "/images/pond-beach-resort.png",
+  image: "src/assets/HomePage-Images/productdev.webp",
   tech: ["React", "Laravel", "MySQL"],
 },
 
