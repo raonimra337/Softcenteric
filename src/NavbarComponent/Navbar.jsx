@@ -1,11 +1,12 @@
 import { Link } from "react-router-dom";
 import logo from "../assets/HomePage-Images/Softcenteric-logo-white.png";
+import { FaChevronDown } from "react-icons/fa";
 import './navbar.css';
 
 function Navbar() {
   return (
     <section className="site-header">
-      <nav className="navbar navbar-expand-lg navbar-dark bg-transparent py-0 fixed-top">
+      <nav className="navbar navbar-expand-lg navbar-dark bg-transparent py-lg-0 fixed-top">
         <div className="container">
 
           {/* LOGO LEFT */}
@@ -32,7 +33,7 @@ function Navbar() {
           </button>
 
           {/* OFFCANVAS */}
-          <div className="offcanvas offcanvas-start text-white" id="sidebar">
+          <div className="offcanvas offcanvas-start text-white bg-dark" id="sidebar">
             <div className="offcanvas-header">
               <Link
                 to="/"
@@ -67,24 +68,78 @@ function Navbar() {
                   </Link>
                 </li>
 
-                <li className="nav-item">
+                <li className="nav-item dropdown">
+
                   <Link
                     to="/services"
-                    className="nav-link text-white nav-anim"
-                    data-bs-dismiss="offcanvas"
+                    className="nav-link d-flex align-items-center gap-2  nav-anim"
+                    id="servicesDropdown"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
                   >
-                    Services
+                    Services 
+                      <FaChevronDown size={12} />
                   </Link>
-                </li>
 
-                <li className="nav-item">
-                  <Link
-                    to="/technologies"
-                    className="nav-link text-white nav-anim"
-                    data-bs-dismiss="offcanvas"
-                  >
-                    Technologies
-                  </Link>
+                  <ul className="dropdown-menu">
+
+                    <li>
+                      <Link
+                        className="dropdown-item nav-anim"
+                        to="/services/software-development"
+                      >                        
+                        SOFTWARE DEVELOPMENT
+                      </Link>
+                    </li>
+
+                    <li>
+                      <Link
+                      className="dropdown-item nav-anim"
+                      to="/services/product-development"
+                      >
+                        PRODUCT DEVELOPMENT
+                      </Link>
+                    </li>
+
+                    <li>
+                      <Link
+                        className="dropdown-item nav-anim"
+                        to="/services/digital-marketing"
+                      >
+                        DIGITAL MARKETING
+                      </Link>
+                    </li>
+
+                    <li>
+                      <Link
+                        className="dropdown-item nav-anim"
+                        to="/services/ui-ux-design"
+                      >
+                        UI/UX DESIGN
+                      </Link>
+                    </li>
+  
+                    <li>
+                      <Link
+                        className="dropdown-item nav-anim"
+                        to="/services/quality-assurance"
+                      >
+                        QUALITY ASSURANCE
+                      </Link>
+                    </li>
+   
+                    <li>
+                      <Link
+                        className="dropdown-item nav-anim"
+                        to="/services/cloud-solutions"
+                      >
+                        CLOUD SOLUTIONS
+                      </Link>
+                    </li>
+
+                  </ul>
+
                 </li>
 
                 <li className="nav-item">
@@ -107,14 +162,96 @@ function Navbar() {
                   </Link>
                 </li>
 
-                <li className="nav-item">
-              <Link
-                to="/portfolio"
-                className="nav-link text-white nav-anim"
-                data-bs-dismiss="offcanvas"
-              >
-                Portfolio
-              </Link>
+                <li className="nav-item dropdown">
+
+                  <Link
+                    to="/portfolio"
+                    className="nav-link d-flex align-items-center gap-2 nav-anim"
+                    id="portfolioDropdown"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    Portfolio 
+                      <FaChevronDown size={12} />
+                  </Link>
+
+                  <ul className="dropdown-menu">
+
+                    <li>
+                      <Link
+                        className="dropdown-item nav-anim"
+                        to="/portfolio/ai-machine-learning"
+                      >
+                        AI & Machine Learning
+                      </Link>
+                    </li>
+
+                    <li>
+                      <Link
+                      className="dropdown-item nav-anim"
+                      to="/portfolio/hardware"
+                      >
+                        Hardware (Arduino UNO)
+                      </Link>
+                    </li>
+
+                    <li>
+                      <Link
+                        className="dropdown-item nav-anim"
+                        to="/portfolio/computer-vision"
+                      >
+                        Computer Vision
+                      </Link>
+                    </li>
+
+                    <li>
+                      <Link
+                        className="dropdown-item nav-anim"
+                        to="/portfolio/networking-system-design"
+                      >
+                        Networking & System Design
+                      </Link>
+                    </li>
+  
+                    <li>
+                      <Link
+                        className="dropdown-item nav-anim"
+                        to="/portfolio/full-stack-web-apps"
+                      >
+                        Full Stack Web Apps
+                      </Link>
+                    </li>
+   
+                    <li>
+                      <Link
+                        className="dropdown-item nav-anim"
+                        to="/portfolio/laravel-php"
+                      >
+                        Laravel & PHP
+                      </Link>
+                    </li>
+  
+                    <li>
+                      <Link
+                        className="dropdown-item nav-anim"
+                        to="/portfolio/corporate-saas"
+                      >
+                        Corporate & SaaS Platforms
+                      </Link>
+                    </li>
+      
+                    <li>
+                      <Link
+                        className="dropdown-item nav-anim"
+                        to="/portfolio/frontend-ui"
+                      >
+                        Frontend & UI
+                      </Link>
+                    </li>
+
+                  </ul>
+
                 </li>
 
                 <li className="nav-item">

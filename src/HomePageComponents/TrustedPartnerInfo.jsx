@@ -4,6 +4,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 
 import "swiper/css";
+import { Link } from 'react-router-dom'
 
 import {
   FaChartLine,
@@ -126,13 +127,17 @@ function TrustedPartnerInfo() {
           </div>
 
           <div className="cta-buttons">
-            <button className="primary-btn">
-              Talk to Experts <FaArrowRight />
-            </button>
+            <Link to = "/">
+              <button className="primary-btn">
+                Talk to Experts <FaArrowRight />
+              </button>
+            </Link>
 
-            <button className="secondary-btn">
-              View Case Studies
-            </button>
+            <Link to ="/">
+              <button className="secondary-btn">
+                View Case Studies
+              </button>
+            </Link>
           </div>
 
         </div>
