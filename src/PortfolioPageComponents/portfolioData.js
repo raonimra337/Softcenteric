@@ -15,7 +15,7 @@ const portfolioData = [
   category: "AI & Machine Learning",
   description:
     "GPT-4o-powered hotel booking platform with RAG search, AI chat support, and seamless reservation management.",
-  image: "/images/liliho.png",
+  image: "src/assets/portfolio-images/AI2.png",
   tech: ["GPT-4o", "RAG", "React", "FastAPI", "AWS"],
 },
  {
@@ -24,7 +24,7 @@ const portfolioData = [
   category: "Hardware (Arduino UNO)",
   description:
     "IoT-based poultry farm with real-time environmental monitoring and AI-powered disease detection.",
-  image: "/images/poultry.png",
+  image: "src/assets/portfolio-images/Hardware2.png",
   tech: ["Arduino UNO", "Firebase", "MobileNetV2"],
 },
 
@@ -34,7 +34,7 @@ const portfolioData = [
   category: "Hardware (Arduino UNO)",
   description:
     "Bluetooth-controlled robotic car with IR obstacle detection and ultrasonic distance sensing.",
-  image: "/images/robotcar.png",
+  image: "src/assets/portfolio-images/Hardware3.png",
   tech: ["Arduino UNO", "IR Sensor", "Bluetooth Module"],
 },
 
@@ -44,7 +44,7 @@ const portfolioData = [
   category: "Hardware (Arduino UNO)",
   description:
     "RF-based wireless audio transmitter and receiver built using Arduino for real-time audio communication.",
-  image: "/images/audio.png",
+  image: "src/assets/portfolio-images/Hardware4.png",
   tech: ["RF Modules", "Microphone", "Arduino UNO"],
 },
 
@@ -54,7 +54,7 @@ const portfolioData = [
   category: "Hardware (Arduino UNO)",
   description:
     "Automated toll collection system using IR sensors, Bluetooth communication, and Python integration.",
-  image: "/images/toll.png",
+  image: "src/assets/portfolio-images/hardware1.png",
   tech: ["Arduino UNO", "IR Sensor", "Python"],
 },
 
@@ -74,7 +74,7 @@ const portfolioData = [
   category: "Computer Vision",
   description:
     "Interactive graph visualization application developed using Python and OpenCV for data representation.",
-  image: "/images/graph-visualization.png",
+  image: "src/assets/portfolio-images/Computer Vision2.png",
   tech: ["Python", "OpenCV"],
 },
 
@@ -84,7 +84,7 @@ const portfolioData = [
   category: "Networking & System Design",
   description:
     "Designed and configured a complete hospital network infrastructure with routing, VLAN segmentation, and secure communication.",
-  image: "/images/hospital-network.png",
+  image: "src/assets/portfolio-images/Networking & System Design.png",
   tech: ["Cisco", "Routing", "Subnetting"],
 },
 
@@ -94,7 +94,7 @@ const portfolioData = [
   category: "Networking & System Design",
   description:
     "Configured a static IP LAN with file sharing, remote desktop access (RDP), and reliable TCP/IP communication.",
-  image: "/images/lan-configuration.png",
+  image: "src/assets/portfolio-images/network3.png",
   tech: ["Networking", "TCP/IP"],
 },
 
@@ -104,7 +104,7 @@ const portfolioData = [
   category: "Networking & System Design",
   description:
     "LAN-based multiplayer quiz game developed using Python sockets with a Tkinter graphical interface.",
-  image: "/images/network-quiz.png",
+  image: "src/assets/portfolio-images/network2.png",
   tech: ["Python", "Socket Programming", "Tkinter"],
 },
 
@@ -114,7 +114,7 @@ const portfolioData = [
   category: "Full Stack Web Apps",
   description:
     "Donor management portal featuring real-time dashboards, analytics, and efficient donation tracking.",
-  image: "/images/degree37.png",
+  image: "src/assets/portfolio-images/Full Stack Web Apps.png",
   tech: ["React", "Node.js", "Redux Toolkit"],
 },
 
@@ -124,7 +124,7 @@ const portfolioData = [
   category: "Full Stack Web Apps",
   description:
     "Healthcare management application with secure authentication, role-based access control, and patient management.",
-  image: "/images/cue-health.png",
+  image: "src/assets/portfolio-images/web2.png",
   tech: ["React", "GraphQL", "MongoDB"],
 },
 
@@ -134,7 +134,7 @@ const portfolioData = [
   category: "Full Stack Web Apps",
   description:
     "Agricultural marketplace connecting farmers and buyers with JWT authentication and GraphQL APIs.",
-  image: "/images/right-farm.png",
+  image: "src/assets/portfolio-images/web3.png",
   tech: ["React", "GraphQL", "MongoDB"],
 },
 
@@ -144,7 +144,7 @@ const portfolioData = [
   category: "Full Stack Web Apps",
   description:
     "Pet care platform offering health tracking, appointment scheduling, and pet management features.",
-  image: "/images/my-dog-care.png",
+  image: "src/assets/portfolio-images/web4.png",
   tech: ["React", "MongoDB"],
 },
 
@@ -154,7 +154,7 @@ const portfolioData = [
   category: "Full Stack Web Apps",
   description:
     "Corporate product management system with backend integration, inventory management, and reporting.",
-  image: "/images/dubai-blocks.png",
+  image: "src/assets/portfolio-images/web5.png",
   tech: ["React", "Node.js", "MySQL"],
 },
 
@@ -164,7 +164,7 @@ const portfolioData = [
   category: "Full Stack Web Apps",
   description:
     "Data insights platform featuring interactive charts, analytics dashboards, and powerful data visualization.",
-  image: "/images/flavorwiki.png",
+  image: "src/assets/portfolio-images/web6.pngg",
   tech: ["Next.js", "D3.js", "PostgreSQL"],
 },
 
@@ -174,7 +174,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Unified platform for booking flights and bus tickets with real-time data integration and secure checkout.",
-  image: "/images/mytm-travels.png",
+  image: "src/assets/portfolio-images/Laravel & PHP.png",
   tech: ["React", "Node.js", "MySQL"],
 },
 
@@ -184,7 +184,7 @@ const portfolioData = [
   category: "Laravel & PHP",
   description:
     "Cloud-based file storage and collaboration platform with secure document management similar to Google Drive.",
-  image: "/images/dillie-dr.png",
+  image: "src/assets/portfolio-images/Laravel & PHP2.png",
   tech: ["React", "Node.js", "AWS"],
 },
 
@@ -334,7 +334,7 @@ const portfolioData = [
   category: "Corporate & SaaS Platforms",
   description:
     "Comprehensive security management suite with REST APIs for monitoring, user management, and system administration.",
-  image: "/images/mcr-suite.png",
+  image: "src/assets/portfolio-images/saas1.png",
   tech: ["React", "Node.js", "MySQL"],
 },
 
@@ -344,7 +344,7 @@ const portfolioData = [
   category: "Corporate & SaaS Platforms",
   description:
     "Healthcare analytics platform providing interactive dashboards, reporting, and data-driven insights.",
-  image: "/images/healthdaq.png",
+  image: "src/assets/portfolio-images/saas2.png",
   tech: ["React", "PostgreSQL"],
 },
 
@@ -354,7 +354,7 @@ const portfolioData = [
   category: "Corporate & SaaS Platforms",
   description:
     "Sports court booking platform with real-time availability, scheduling, and live booking updates.",
-  image: "/images/khelcourt.png",
+  image: "src/assets/portfolio-images/saas3.png",
   tech: ["React", "Express.js", "API"],
 },
 
@@ -364,7 +364,7 @@ const portfolioData = [
   category: "Corporate & SaaS Platforms",
   description:
     "Event management and meeting coordination platform for pharmaceutical conferences with smart scheduling.",
-  image: "/images/pharma-partnering-summit.png",
+  image: "src/assets/portfolio-images/saas4.png",
   tech: ["Next.js", "Node.js", "MySQL"],
 },
 
@@ -374,7 +374,7 @@ const portfolioData = [
   category: "Frontend & UI",
   description:
     "Goods transport platform with live shipment tracking, order management, and logistics monitoring.",
-  image: "/images/loadkaro.png",
+  image: "src/assets/portfolio-images/ui1.png",
   tech: ["React", "Redux Toolkit"],
 },
 
@@ -384,7 +384,7 @@ const portfolioData = [
   category: "Frontend & UI",
   description:
     "Responsive real estate platform for browsing, searching, and managing property listings.",
-  image: "/images/remax.png",
+  image: "src/assets/portfolio-images/ui2.png",
   tech: ["Laravel", "Bootstrap"],
 },
 
@@ -394,7 +394,7 @@ const portfolioData = [
   category: "Frontend & UI",
   description:
     "Video streaming platform with Redux-powered state management, responsive UI, and media playback features.",
-  image: "/images/youtube-clone.png",
+  image: "src/assets/portfolio-images/ui3.png",
   tech: ["React", "Redux", "CSS3"],
 },
 
@@ -404,7 +404,7 @@ const portfolioData = [
   category: "Frontend & UI",
   description:
     "Laravel-based e-commerce platform with a custom user interface, product catalog, and shopping cart functionality.",
-  image: "/images/rawal-ecommerce.png",
+  image: "src/assets/portfolio-images/ui4.png",
   tech: ["Laravel", "Bootstrap"],
 },
 ];
