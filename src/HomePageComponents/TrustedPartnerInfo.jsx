@@ -127,13 +127,19 @@ function TrustedPartnerInfo() {
           </div>
 
           <div className="cta-buttons">
-            <Link to = "/">
+            <Link 
+              to = "/contact"
+              target="_self"
+            >
               <button className="primary-btn">
                 Talk to Experts <FaArrowRight />
               </button>
             </Link>
 
-            <Link to ="/">
+            <Link 
+              to ="/#imapct"
+              target="_self"
+            >
               <button className="secondary-btn">
                 View Case Studies
               </button>
