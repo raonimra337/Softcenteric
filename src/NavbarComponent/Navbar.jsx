@@ -60,10 +60,9 @@ function Navbar() {
             
                 <li className="nav-item">
                   <Link
-                    to="/"
                     className="nav-link text-white nav-anim"
-                    data-bs-dismiss="offcanvas"
-                  >
+                    to="/"
+                  >                        
                     Home
                   </Link>
                 </li>
@@ -72,11 +71,11 @@ function Navbar() {
 
                   <Link
                     to="/services"
-                    className="nav-link d-flex align-items-center gap-2  nav-anim"
-                    id="servicesDropdown"
-                    role="button"
-                    data-bs-toggle="dropdown"
-                    aria-expanded="false"
+                    className="nav-link d-flex align-items-center gap-2 nav-anim"
+                    // id="servicesDropdown"
+                    // role="button"
+                    // data-bs-toggle="dropdown"
+                    // aria-expanded="false"
                   >
                     Services 
                       <FaChevronDown size={12} />
@@ -146,7 +145,6 @@ function Navbar() {
                   <Link
                     to="/industries"
                     className="nav-link text-white nav-anim"
-                    data-bs-dismiss="offcanvas"
                   >
                     Industries
                   </Link>
@@ -156,7 +154,7 @@ function Navbar() {
                   <Link
                     to="/team"
                     className="nav-link text-white nav-anim"
-                    data-bs-dismiss="offcanvas"
+                    
                   >
                     Team
                   </Link>
@@ -167,10 +165,10 @@ function Navbar() {
                   <Link
                     to="/portfolio"
                     className="nav-link d-flex align-items-center gap-2 nav-anim"
-                    id="portfolioDropdown"
-                    role="button"
-                    data-bs-toggle="dropdown"
-                    aria-expanded="false"
+                    // id="portfolioDropdown"
+                    // role="button"
+                    // data-bs-toggle="dropdown"
+                    // aria-expanded="false"
                   >
                     Portfolio 
                       <FaChevronDown size={12} />
@@ -258,7 +256,7 @@ function Navbar() {
                   <Link
                     to="/about"
                     className="nav-link text-white nav-anim"
-                    data-bs-dismiss="offcanvas"
+                    
                   >
                     About
                   </Link>
@@ -269,7 +267,7 @@ function Navbar() {
                 <Link
                   to="/contact"
                   className="nav-link p-0 ms-auto"
-                  data-bs-dismiss="offcanvas"
+                  
                 >
                   Contact Us
                 </Link>
