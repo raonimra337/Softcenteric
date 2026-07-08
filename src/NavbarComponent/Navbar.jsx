@@ -165,10 +165,10 @@ function Navbar() {
                   <Link
                     to="/portfolio"
                     className="nav-link d-flex align-items-center gap-2 nav-anim"
-                    // id="portfolioDropdown"
-                    // role="button"
-                    // data-bs-toggle="dropdown"
-                    // aria-expanded="false"
+                    id="portfolioDropdown"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
                   >
                     Portfolio 
                       <FaChevronDown size={12} />
