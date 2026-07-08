@@ -93,7 +93,7 @@ function HomeCollaboration() {
                     ))}
                   </ul>
 
-                  <button className="collaboration-arrow">
+                  <button className="collaboration-arrow">       
                     <FaArrowRight />
                   </button>
 

@@ -45,13 +45,20 @@ function Home() {
         </p>
 
         <div className ="buttons">
-          <Link to="/" className="m-2">
-            <button className="btn1 rounded-5 border-0 p-3 ps-4 pe-4 fw-bold">
-              Start Your Project
-            </button>
-          </Link>
+          <Link 
+            to="/" 
+            target="_blank" 
+            className="m-2"
+            >
+              <button className="btn1 rounded-5 border-0 p-3 ps-4 pe-4 fw-bold">
+                Start Your Project
+              </button>
+            </Link>
 
-          <Link to="/" className="m-2">
+          <Link 
+            to="/#impact"
+            target="_self"
+            className="m-2">
             <button className="btn2 rounded-5 border p-3 bg-transparent text-white ps-5 pe-5 fw-bold">
               See Our Work
             </button>

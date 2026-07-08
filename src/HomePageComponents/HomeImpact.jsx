@@ -30,7 +30,7 @@ function HomeImpact() {
   ];
 
   return (
-    <section className="home-impact">
+    <section className="home-impact" id="impact">
       <div className="container">
 
         <div className="text-center">
