@@ -1,5 +1,7 @@
 import "./footer.css";
 
+import { Link } from 'react-router-dom'
+
 import {
   FaFacebookF,
   FaInstagram,
@@ -22,9 +24,14 @@ function Footer() {
             and consulting services for businesses worldwide.
           </p>
 
-          <button className="footer-btn">
-            Get In Touch <FaArrowRight />
-          </button>
+          <Link 
+            to ="/contact"
+            target = "_parent"
+          >
+            <button className="footer-btn">
+              Get In Touch <FaArrowRight />
+            </button>
+          </Link>
         </div>
       </div>
 

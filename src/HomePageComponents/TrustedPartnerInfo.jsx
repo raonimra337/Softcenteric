@@ -129,7 +129,7 @@ function TrustedPartnerInfo() {
           <div className="cta-buttons">
             <Link 
               to = "/contact"
-              target="_self"
+              target="_blank"
             >
               <button className="primary-btn">
                 Talk to Experts <FaArrowRight />
@@ -138,7 +138,7 @@ function TrustedPartnerInfo() {
 
             <Link 
               to ="/#imapct"
-              target="_self"
+              target="_top"
             >
               <button className="secondary-btn">
                 View Case Studies
