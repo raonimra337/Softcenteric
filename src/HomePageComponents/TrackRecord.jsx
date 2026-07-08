@@ -32,7 +32,7 @@ const TrackRecord = () => {
   ];
 
   return (
-    <section className="track-section">
+    <section className="track-section bg-dark">
       <div className="track-overlay"></div>
 
       <div className="container">

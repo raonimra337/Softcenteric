@@ -55,7 +55,7 @@ function ClientReview() {
             <div className="col-lg-4 col-md-6" key={index}>
               <div className="review-card">
 
-                <FaQuoteLeft className="quote-icon pb-3" />
+                <FaQuoteLeft className="quote-icon pb-4 mb-0" />
 
                 <p className="review-text">
                   "{item.review}"

@@ -71,7 +71,7 @@
   background: #ffffff;
   border: 1px solid rgba(201, 156, 73, 0.25);
   border-radius: 25px;
-  padding: 40px 30px;
+  padding: 30px 30px;
   height: 100%;
   transition: 0.4s ease;
   box-shadow: 0 10px 35px rgba(0, 0, 0, 0.06);
@@ -102,10 +102,10 @@
 
 .review-text {
   color: #444;
-  font-size: 20px;
+  font-size: 18px;
   line-height: 1.8;
   font-style: italic;
-  min-height: 180px;
+  min-height: 120px;
 }
 
 /* User */
@@ -113,8 +113,8 @@
 .review-user {
   display: flex;
   align-items: center;
-  margin-top: 25px;
-  padding-top: 25px;
+  margin-top: 20px;
+  padding-top: 20px;
   border-top: 1px solid rgba(201, 156, 73, 0.15);
 }
 

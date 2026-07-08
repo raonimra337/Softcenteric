@@ -1,48 +1,50 @@
 import "./servicesPage.css";
 import { Link } from 'react-router-dom'
 
+import icon1 from "../assets/Services-icons/icon1.png";
+import icon2 from "../assets/Services-icons/icon2.png";
+import icon3 from "../assets/Services-icons/icon3.png";
+import icon4 from "../assets/Services-icons/icon4.png";
+import icon5 from "../assets/Services-icons/icon5.png";
+import icon6 from "../assets/Services-icons/icon6.png";
+
 function ServicesPage() {
   const services = [
   {
     no: "01",
     title: "SOFTWARE DEVELOPMENT",
     desc: "We build highly scalable websites, mobile apps, and business-ready software solutions tailored to your organization.",
-    icon: "src/assets/Services-icons/icon1.png",
+    icon: icon1,
   },
-
   {
     no: "02",
     title: "PRODUCT DEVELOPMENT",
     desc: "We ideate and engineer robust products, ensuring innovation and scalability throughout the development lifecycle.",
-    icon: "src/assets/Services-icons/icon2.png",
+    icon: icon2,
   },
-
   {
     no: "03",
     title: "DIGITAL MARKETING",
     desc: "Our result-driven digital marketing services help your brand drive engagement, increase visibility, and generate leads.",
-    icon: "src/assets/Services-icons/icon3.png",
+    icon: icon3,
   },
-
   {
     no: "04",
     title: "UI/UX DESIGN",
     desc: "Our creative team crafts intuitive, engaging, and user-centric digital experiences that elevate your brand identity.",
-    icon: "src/assets/Services-icons/icon4.png",
+    icon: icon4,
   },
-
   {
     no: "05",
     title: "QUALITY ASSURANCE",
     desc: "Ensure flawless software performance with our comprehensive testing and quality assurance services.",
-    icon: "src/assets/Services-icons/icon5.png",
+    icon: icon5,
   },
-
   {
     no: "06",
     title: "CLOUD SOLUTIONS",
     desc: "We help businesses leverage cloud technologies to improve scalability, reduce costs, and accelerate digital transformation.",
-    icon: "src/assets/Services-icons/icon6.png",
+    icon: icon6,
   },
 ];
   return (
