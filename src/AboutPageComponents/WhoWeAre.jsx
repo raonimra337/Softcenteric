@@ -66,7 +66,10 @@ function WhoWeAre() {
               success for our clients and their audiences.
             </p>
 
-            <Link to = "/contact">
+            <Link 
+              to = "/contact"
+              target="_parent"
+            >
               <button className="connect-btn mb-5">
                 Connect with Our Team →
               </button>

@@ -94,7 +94,7 @@
 
 .section-title h2 {
   font-size: 45px;
-  color: #081426;
+  color: #1a1c1f;
   font-weight: 700;
 }
 
@@ -122,17 +122,40 @@
 }
 
 .office-card h4 {
-  color: #081426;
+  color: #17191d;
   font-weight: 700;
 }
 
 .office-card p {
-  color: #666;
+  color: #585858;
 }
 
 .office-card span {
-  color: #c89b4a;
+  color: #ab883e;
   font-weight: 600;
+}
+
+.office-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #d39e35;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.office-link svg {
+  font-size: 17px;
+  color: #a06c0a;
+}
+
+.office-link:hover {
+  color: #b88933;
+}
+
+#office-email:hover{
+  text-decoration: underline!important;
 }
 
 /* MAP */

@@ -2,6 +2,9 @@ import { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
 import "./contact.css";
 
+import { Link } from 'react-router-dom'
+import { FaPhoneAlt, FaEnvelope } from "react-icons/fa";
+
 function ContactPage() {
   const form = useRef();
 
@@ -12,6 +15,7 @@ function ContactPage() {
       country: "Pakistan",
       address: "Lahore, Pakistan",
       phone: "+92 42 99031000",
+      email: "info@softcenteric.com",
       icon: "src/assets/location-icons/pakistan.png",
     },
   ];
@@ -162,7 +166,24 @@ function ContactPage() {
 
                   <p>{office.address}</p>
 
-                  <span>{office.phone}</span>
+                  <Link
+                    to={`tel:${office.phone.replace(/\s/g, "")}`}
+                    className="office-link"
+                  >
+                    <FaPhoneAlt />
+                    {office.phone}
+                  </Link>
+
+                  <br />
+
+                  <Link
+                    to={`mailto:${office.email}`}
+                    className="office-link"
+                    id="office-email"
+                  >
+                    <FaEnvelope className="me-1" />
+                    {office.email}
+                  </Link>
 
                 </div>
               </div>

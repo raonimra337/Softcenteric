@@ -31,13 +31,16 @@ function ReadyToElevate() {
 
           <div className="ready-buttons">
 
-            <Link to="/contact">
+            <Link 
+              to="/contact"
+              target="_parent"
+            >
               <button className="contact-btn">
                 Contact Us
               </button>
             </Link>
 
-            <Link to="/contact">
+            <Link to="tel:+924299031000">
               <button className="call-btn">
                 Call +92 42 99031000
               </button>
