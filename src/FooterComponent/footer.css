@@ -80,10 +80,16 @@
 }
 
 .footer-tags span {
-  padding: 8px 18px;
+  padding: 6px 15px;
   border-radius: 30px;
   border: 1px solid rgba(212, 162, 76, .4);
   color: #d4a24c;
+  font-weight: 500;
+}
+
+.footer-tags span:hover{
+  background-color: #b3863a;
+  color: #fff;
 }
 
 /* Newsletter */

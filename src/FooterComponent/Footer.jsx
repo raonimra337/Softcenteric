@@ -68,10 +68,42 @@ function Footer() {
               <h4>Company</h4>
 
               <ul>
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Solutions</a></li>
-                <li><a href="#">About Us</a></li>
-                <li><a href="#">Contact</a></li>
+                <li>
+                  <Link 
+                    to ="/services"
+                    target="_parent"
+                  >
+                    Services
+                  </Link>
+                </li>
+
+                <li>
+                  <Link 
+                    to ="/"
+                    target="_parent"
+                  >
+                    Solutions
+                  </Link>
+                </li>
+
+                <li>
+                  <Link 
+                    to ="/about"
+                    target="_parent"
+                  >
+                    About Us
+                  </Link>
+                </li>
+
+                <li>
+                  <Link 
+                    to ="/contact"
+                    target="_parent"
+                  >
+                    Contact Us
+                  </Link>
+                </li>
+                
               </ul>
             </div>
           </div>
