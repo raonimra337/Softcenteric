@@ -113,8 +113,33 @@
     color: #c89a42!important;
 }
 
-.dropdown-toggle::after {
-    display: none;
+/* Dropdown Item States */
+
+.dropdown-item:hover,
+.dropdown-item:focus,
+.dropdown-item:active,
+.dropdown-item.active {
+    background-color: #1b1b1b !important;
+    color: #c89a42 !important;
+}
+
+/* React Router Link Active */
+.dropdown-menu .nav-link.active,
+.dropdown-menu .dropdown-item.active {
+    background-color: #1b1b1b !important;
+    color: #c89a42 !important;
+}
+
+/* Bootstrap active state */
+.dropdown-menu .dropdown-item:active {
+    background-color: #1b1b1b !important;
+    color: #c89a42 !important;
+}
+
+/* Remove blue focus shadow */
+.dropdown-item:focus-visible {
+    outline: none;
+    box-shadow: none !important;
 }
 
 .dropdown:hover .dropdown-menu {
