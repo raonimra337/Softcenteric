@@ -62,6 +62,7 @@ function Navbar() {
                   <Link
                     className="nav-link text-white nav-anim"
                     to="/"
+                    target="_parent"
                   >                        
                     Home
                   </Link>
@@ -71,6 +72,7 @@ function Navbar() {
 
                   <Link
                     to="/services"
+                    target="_parent"
                     className="nav-link d-flex align-items-center gap-2 nav-anim"
                   >
                     Services 
@@ -83,6 +85,7 @@ function Navbar() {
                       <Link
                         className="nav-link dropdown-item nav-anim"
                         to="/services/software-development"
+                        target="_parent"
                       >                        
                         SOFTWARE DEVELOPMENT
                       </Link>
@@ -92,6 +95,7 @@ function Navbar() {
                       <Link
                       className="nav-link dropdown-item nav-anim"
                       to="/services/product-development"
+                      target="_parent"
                       >
                         PRODUCT DEVELOPMENT
                       </Link>
@@ -101,6 +105,7 @@ function Navbar() {
                       <Link
                         className="nav-link dropdown-item nav-anim"
                         to="/services/digital-marketing"
+                        target="_parent"
                       >
                         DIGITAL MARKETING
                       </Link>
@@ -110,6 +115,7 @@ function Navbar() {
                       <Link
                         className="nav-link dropdown-item nav-anim"
                         to="/services/ui-ux-design"
+                        target="_parent"
                       >
                         UI/UX DESIGN
                       </Link>
@@ -119,6 +125,7 @@ function Navbar() {
                       <Link
                         className="nav-link dropdown-item nav-anim"
                         to="/services/quality-assurance"
+                        target="_parent"
                       >
                         QUALITY ASSURANCE
                       </Link>
@@ -128,6 +135,7 @@ function Navbar() {
                       <Link
                         className="nav-link dropdown-item nav-anim"
                         to="/services/cloud-solutions"
+                        target="_parent"
                       >
                         CLOUD SOLUTIONS
                       </Link>
@@ -140,6 +148,7 @@ function Navbar() {
                 <li className="nav-item">
                   <Link
                     to="/industries"
+                    target="_parent"
                     className="nav-link text-white nav-anim"
                   >
                     Industries
@@ -149,6 +158,7 @@ function Navbar() {
                 <li className="nav-item">
                   <Link
                     to="/team"
+                    target="_parent"
                     className="nav-link text-white nav-anim"
                     
                   >
@@ -160,6 +170,7 @@ function Navbar() {
 
                   <Link
                     to="/portfolio"
+                    target="_parent"
                     className="nav-link d-flex align-items-center gap-2 nav-anim"
                   >
                     Portfolio 
@@ -172,6 +183,7 @@ function Navbar() {
                       <Link
                         className="nav-link dropdown-item nav-anim"
                         to="/portfolio/ai-machine-learning"
+                        target="_parent"
                       >
                         AI & Machine Learning
                       </Link>
@@ -181,6 +193,7 @@ function Navbar() {
                       <Link
                       className="nav-link dropdown-item nav-anim"
                       to="/portfolio/hardware"
+                      target="_parent"
                       >
                         Hardware (Arduino UNO)
                       </Link>
@@ -190,6 +203,7 @@ function Navbar() {
                       <Link
                         className="nav-link dropdown-item nav-anim"
                         to="/portfolio/computer-vision"
+                        target="_parent"
                       >
                         Computer Vision
                       </Link>
@@ -199,6 +213,7 @@ function Navbar() {
                       <Link
                         className="nav-link dropdown-item nav-anim"
                         to="/portfolio/networking-system-design"
+                        target="_parent"
                       >
                         Networking & System Design
                       </Link>
@@ -208,6 +223,7 @@ function Navbar() {
                       <Link
                         className="nav-link dropdown-item nav-anim"
                         to="/portfolio/full-stack-web-apps"
+                        target="_parent"
                       >
                         Full Stack Web Apps
                       </Link>
@@ -217,6 +233,7 @@ function Navbar() {
                       <Link
                         className="nav-link dropdown-item nav-anim"
                         to="/portfolio/laravel-php"
+                        target="_parent"
                       >
                         Laravel & PHP
                       </Link>
@@ -226,6 +243,7 @@ function Navbar() {
                       <Link
                         className="nav-link dropdown-item nav-anim"
                         to="/portfolio/corporate-saas"
+                        target="_parent"
                       >
                         Corporate & SaaS Platforms
                       </Link>
@@ -235,6 +253,7 @@ function Navbar() {
                       <Link
                         className="nav-link dropdown-item nav-anim"
                         to="/portfolio/frontend-ui"
+                        target="_parent"
                       >
                         Frontend & UI
                       </Link>
@@ -247,6 +266,7 @@ function Navbar() {
                 <li className="nav-item">
                   <Link
                     to="/about"
+                    target="_parent"
                     className="nav-link text-white nav-anim"
                     
                   >
@@ -258,6 +278,7 @@ function Navbar() {
               <ul className="btn-contact align-items-center">
                 <Link
                   to="/contact"
+                  target="_parent"
                   className="nav-link p-0 ms-auto"
                   
                 >
