@@ -12,36 +12,43 @@ const teamMembers = [
     name: "Umair Aslam",
     role: "CEO",
     image: "src/assets/team-members-pics/umair-aslam.png",
+    linkedin: "https://www.linkedin.com/in/umair-aslam/",
   },
   {
     name: "Muhammad Awais",
     role: "CTO",
     image: "src/assets/team-members-pics/muhammad-awais.png",
+    linkedin: "https://www.linkedin.com/in/engineer-awais-ali/",
   },
   {
     name: "Mehmood Iqbal",
     role: "CFO",
     image: "src/assets/team-members-pics/mehmood-iqbal.png",
+    linkedin: "https://www.linkedin.com/in/mehmood-iqbal-890662381/",
   },
   {
     name: "Umair Subhani",
     role: "Senior Software Engineer",
     image: "src/assets/team-members-pics/umair-subhani.png",
+    linkedin: "https://www.linkedin.com/in/Umair-subhani-4667b1113/",
   },
   {
     name: "Anus Saleem",
     role: "Senior Frontend Developer",
     image: "src/assets/team-members-pics/anus-saleem.png",
+    linkedin: "https://www.linkedin.com/in/anus-saleem-24a5791b3/",
   },
   {
     name: "Wajeeha Nadeem",
     role: "AI Engineer",
     image: "src/assets/team-members-pics/wajeeha-nadeem.png",
+    linkedin: "https://www.linkedin.com/in/wajeeha-nadeem-/",
   },
   {
     name: "Rao Usman",
     role: "SEO Specialist",
     image: "src/assets/team-members-pics/rao-usman.png",
+    linkedin: "https://www.linkedin.com/in/raousman38/",
   },
 ];
 
@@ -102,7 +109,11 @@ function TeamPage() {
                   <span>{member.role}</span>
                   <h3>{member.name}</h3>
 
-                  <Link to="/">
+                  <Link 
+                    to={member.linkedin} 
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     <button className="profile-btn">
                       VIEW PROFILE
                     </button>
