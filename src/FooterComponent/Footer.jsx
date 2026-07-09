@@ -79,15 +79,6 @@ function Footer() {
 
                 <li>
                   <Link 
-                    to ="/"
-                    target="_parent"
-                  >
-                    Solutions
-                  </Link>
-                </li>
-
-                <li>
-                  <Link 
                     to ="/about"
                     target="_parent"
                   >
