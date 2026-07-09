@@ -72,10 +72,6 @@ function Navbar() {
                   <Link
                     to="/services"
                     className="nav-link d-flex align-items-center gap-2 nav-anim"
-                    // id="servicesDropdown"
-                    // role="button"
-                    // data-bs-toggle="dropdown"
-                    // aria-expanded="false"
                   >
                     Services 
                       <FaChevronDown size={12} />
@@ -85,7 +81,7 @@ function Navbar() {
 
                     <li>
                       <Link
-                        className="dropdown-item nav-anim"
+                        className="nav-link dropdown-item nav-anim"
                         to="/services/software-development"
                       >                        
                         SOFTWARE DEVELOPMENT
@@ -94,7 +90,7 @@ function Navbar() {
 
                     <li>
                       <Link
-                      className="dropdown-item nav-anim"
+                      className="nav-link dropdown-item nav-anim"
                       to="/services/product-development"
                       >
                         PRODUCT DEVELOPMENT
@@ -103,7 +99,7 @@ function Navbar() {
 
                     <li>
                       <Link
-                        className="dropdown-item nav-anim"
+                        className="nav-link dropdown-item nav-anim"
                         to="/services/digital-marketing"
                       >
                         DIGITAL MARKETING
@@ -112,7 +108,7 @@ function Navbar() {
 
                     <li>
                       <Link
-                        className="dropdown-item nav-anim"
+                        className="nav-link dropdown-item nav-anim"
                         to="/services/ui-ux-design"
                       >
                         UI/UX DESIGN
@@ -121,7 +117,7 @@ function Navbar() {
   
                     <li>
                       <Link
-                        className="dropdown-item nav-anim"
+                        className="nav-link dropdown-item nav-anim"
                         to="/services/quality-assurance"
                       >
                         QUALITY ASSURANCE
@@ -130,7 +126,7 @@ function Navbar() {
    
                     <li>
                       <Link
-                        className="dropdown-item nav-anim"
+                        className="nav-link dropdown-item nav-anim"
                         to="/services/cloud-solutions"
                       >
                         CLOUD SOLUTIONS
@@ -165,10 +161,6 @@ function Navbar() {
                   <Link
                     to="/portfolio"
                     className="nav-link d-flex align-items-center gap-2 nav-anim"
-                    id="portfolioDropdown"
-                    role="button"
-                    data-bs-toggle="dropdown"
-                    aria-expanded="false"
                   >
                     Portfolio 
                       <FaChevronDown size={12} />
@@ -178,7 +170,7 @@ function Navbar() {
 
                     <li>
                       <Link
-                        className="dropdown-item nav-anim"
+                        className="nav-link dropdown-item nav-anim"
                         to="/portfolio/ai-machine-learning"
                       >
                         AI & Machine Learning
@@ -187,7 +179,7 @@ function Navbar() {
 
                     <li>
                       <Link
-                      className="dropdown-item nav-anim"
+                      className="nav-link dropdown-item nav-anim"
                       to="/portfolio/hardware"
                       >
                         Hardware (Arduino UNO)
@@ -196,7 +188,7 @@ function Navbar() {
 
                     <li>
                       <Link
-                        className="dropdown-item nav-anim"
+                        className="nav-link dropdown-item nav-anim"
                         to="/portfolio/computer-vision"
                       >
                         Computer Vision
@@ -205,7 +197,7 @@ function Navbar() {
 
                     <li>
                       <Link
-                        className="dropdown-item nav-anim"
+                        className="nav-link dropdown-item nav-anim"
                         to="/portfolio/networking-system-design"
                       >
                         Networking & System Design
@@ -214,7 +206,7 @@ function Navbar() {
   
                     <li>
                       <Link
-                        className="dropdown-item nav-anim"
+                        className="nav-link dropdown-item nav-anim"
                         to="/portfolio/full-stack-web-apps"
                       >
                         Full Stack Web Apps
@@ -223,7 +215,7 @@ function Navbar() {
    
                     <li>
                       <Link
-                        className="dropdown-item nav-anim"
+                        className="nav-link dropdown-item nav-anim"
                         to="/portfolio/laravel-php"
                       >
                         Laravel & PHP
@@ -232,7 +224,7 @@ function Navbar() {
   
                     <li>
                       <Link
-                        className="dropdown-item nav-anim"
+                        className="nav-link dropdown-item nav-anim"
                         to="/portfolio/corporate-saas"
                       >
                         Corporate & SaaS Platforms
@@ -241,7 +233,7 @@ function Navbar() {
       
                     <li>
                       <Link
-                        className="dropdown-item nav-anim"
+                        className="nav-link dropdown-item nav-anim"
                         to="/portfolio/frontend-ui"
                       >
                         Frontend & UI

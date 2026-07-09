@@ -97,7 +97,6 @@
     border-radius: 16px!important;
     padding: 10px!important;
     min-width: 280px!important;
-    /* margin-top: 12px!important; */
     padding-bottom: 8px!important;
     transform:translateY(12px);
 }
@@ -199,6 +198,6 @@
   .btn-contact {
     width: 100%!important;
     text-align: center;
-    margin-top: 5%!important;
+    margin-top: 0!important;
   }
 }
