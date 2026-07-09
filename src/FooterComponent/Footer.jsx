@@ -115,9 +115,30 @@ function Footer() {
               <h4>Support</h4>
 
               <ul>
-                <li><a href="#">FAQs</a></li>
-                <li><a href="#">Privacy Policy</a></li>
-                <li><a href="#">Terms & Conditions</a></li>
+                <li>
+                  <Link 
+                    to="/"
+                  >
+                    FAQs
+                  </Link>
+                </li>
+
+                <li>
+                  <Link 
+                    to="/"
+                  >
+                    Privacy Policy
+                  </Link>
+                </li>
+
+                <li>
+                  <Link 
+                    to="/"
+                  >
+                    Terms & Conditions
+                  </Link>
+                </li>
+
               </ul>
             </div>
           </div>
@@ -146,9 +167,27 @@ function Footer() {
         <div className="footer-bottom">
 
           <div className="social-icons">
-            <a href="#"><FaFacebookF /></a>
-            <a href="#"><FaInstagram /></a>
-            <a href="#"><FaLinkedinIn /></a>
+            <Link 
+              to="https://www.facebook.com/softcenteric/"
+              target="_blank"
+            >
+              <FaFacebookF />
+            </Link>
+
+            <Link 
+              to="https://www.instagram.com/softcenteric/"
+              target="_blank"
+            >
+              <FaInstagram />
+            </Link>
+
+            <Link 
+              to="https://www.linkedin.com/company/softcentric/"
+              target="_blank"
+            >
+              <FaLinkedinIn />
+            </Link>
+
           </div>
 
           <p>
