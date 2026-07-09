@@ -22,12 +22,7 @@ function App() {
 
         {/* Services */}
         <Route path="/services" element={<ServicesPage />} />
-        <Route path="/services/software-development" element={<ServicesPage />} />
-        <Route path="/services/product-development" element={<ServicesPage />} />
-        <Route path="/services/digital-marketing" element={<ServicesPage />} />
-        <Route path="/services/ui-ux-design" element={<ServicesPage />} />
-        <Route path="/services/quality-assurance" element={<ServicesPage />} />
-        <Route path="/services/cloud-solutions" element={<ServicesPage />} />
+        <Route path="/services/:serviceName" element={<ServicesPage />} />
 
         {/* Industries */}
         <Route path="/industries" element={<IndustriesPage />} />
