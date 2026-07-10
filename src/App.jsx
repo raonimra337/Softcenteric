@@ -31,15 +31,9 @@ function App() {
         <Route path="/team" element={<TeamPage />} />
 
         {/* Portfolio */}
+
         <Route path="/portfolio" element={<PortfolioPage />} />
-        <Route path="/portfolio/ai-machine-learning" element={<PortfolioPage />} />
-        <Route path="/portfolio/hardware" element={<PortfolioPage />} />
-        <Route path="/portfolio/computer-vision" element={<PortfolioPage />} />
-        <Route path="/portfolio/networking-system-design" element={<PortfolioPage />} />
-        <Route path="/portfolio/full-stack-web-apps" element={<PortfolioPage />} />
-        <Route path="/portfolio/laravel-php" element={<PortfolioPage />} />
-        <Route path="/portfolio/corporate-saas" element={<PortfolioPage />} />
-        <Route path="/portfolio/frontend-ui" element={<PortfolioPage />} />
+        <Route path="/portfolio/:category" element={<PortfolioPage />} />
 
         {/* About */}
         <Route path="/about" element={<AboutPage />} />

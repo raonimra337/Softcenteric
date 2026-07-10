@@ -1,8 +1,7 @@
-import { useState } from "react";
 import { FaArrowRight } from "react-icons/fa";
-import portfolioData from "./portfolioData.js";
+import portfolioData from "./portfolioData";
 import "./portfoliocards.css";
-import { Link } from "react-router-dom";
+import { Link, useNavigate, useParams } from "react-router-dom";
 
 const categories = [
   "All Projects",
@@ -16,8 +15,36 @@ const categories = [
   "Frontend & UI",
 ];
 
+const slugToCategory = {
+  "ai-machine-learning": "AI & Machine Learning",
+  hardware: "Hardware (Arduino UNO)",
+  "computer-vision": "Computer Vision",
+  "networking-system-design": "Networking & System Design",
+  "full-stack-web-apps": "Full Stack Web Apps",
+  "laravel-php": "Laravel & PHP",
+  "corporate-saas": "Corporate & SaaS Platforms",
+  "frontend-ui": "Frontend & UI",
+};
+
+const categoryToSlug = {
+  "All Projects": "",
+  "AI & Machine Learning": "ai-machine-learning",
+  "Hardware (Arduino UNO)": "hardware",
+  "Computer Vision": "computer-vision",
+  "Networking & System Design": "networking-system-design",
+  "Full Stack Web Apps": "full-stack-web-apps",
+  "Laravel & PHP": "laravel-php",
+  "Corporate & SaaS Platforms": "corporate-saas",
+  "Frontend & UI": "frontend-ui",
+};
+
 function PortfolioCards() {
-  const [activeCategory, setActiveCategory] = useState("All Projects");
+  const navigate = useNavigate();
+  const { category } = useParams();
+
+  const activeCategory = category
+    ? slugToCategory[category]
+    : "All Projects";
 
   const filteredProjects =
     activeCategory === "All Projects"
@@ -30,8 +57,6 @@ function PortfolioCards() {
     <section className="portfolio-section">
       <div className="container">
 
-        {/* Heading */}
-
         <div className="portfolio-heading">
           <span className="p-2 rounded-5">OUR WORK</span>
           <h2>Featured Portfolio</h2>
@@ -41,23 +66,22 @@ function PortfolioCards() {
           </p>
         </div>
 
-        {/* Category Buttons */}
-
         <div className="portfolio-filter">
-          {categories.map((category) => (
+          {categories.map((cat) => (
             <button
-              key={category}
+              key={cat}
               className={`filter-btn ${
-                activeCategory === category ? "active" : ""
+                activeCategory === cat ? "active" : ""
               }`}
-              onClick={() => setActiveCategory(category)}
+              onClick={() => {
+                const slug = categoryToSlug[cat];
+                navigate(slug ? `/portfolio/${slug}` : "/portfolio");
+              }}
             >
-              {category}
+              {cat}
             </button>
           ))}
         </div>
-
-        {/* Cards */}
 
         <div className="portfolio-grid">
           {filteredProjects.map((project) => (
@@ -83,11 +107,10 @@ function PortfolioCards() {
                   ))}
                 </div>
 
-                <Link to= "/">
+                <Link to="/">
                   <button className="view-btn">
-                    View Project
-                  <FaArrowRight />
-                </button>
+                    View Project <FaArrowRight />
+                  </button>
                 </Link>
 
               </div>
