@@ -62,12 +62,12 @@ const services = [
 
 function HomeServices() {
 return (
-  <section className="services-carousel ">
+  <section className="services-carousel">
     <div className="services-header">
       <h2>Our
         <span> Services</span>
       </h2>
-      <p className="pb-5">
+      <p>
         We provide innovative digital solutions to help businesses grow,
         scale and succeed in the modern world.
       </p>
