@@ -91,7 +91,7 @@ function WhoWeAre() {
 
             <div className="impact-heading">
 
-              <small>OUR IMPACT</small>
+              {/* <small>OUR IMPACT</small> */}
 
               <h2>
                 Results That Reflect Our Commitment
