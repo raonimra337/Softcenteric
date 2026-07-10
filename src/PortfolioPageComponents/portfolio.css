@@ -9,7 +9,7 @@
 .portfolio-hero{
     background:#111;
     color:white;
-    padding:130px 8%;
+    padding: 160px 0px 80px 0px;
 }
 
 .portfolio-container{
@@ -18,16 +18,16 @@
 }
 
 .portfolio-title{
-    font-size:90px;
-    font-weight:300;
+    font-size:60px;
+    font-weight:700;
     line-height:1;
-    margin-bottom:80px;
+    margin-bottom: 40px;
     color:#fff;
 }
 
 .portfolio-title span{
     color:var(--secondary);
-    font-weight:700;
+    font-weight:800;
 }
 
 .portfolio-content{
@@ -46,7 +46,7 @@
 
 .small-title{
     color:var(--secondary);
-    font-size:18px;
+    font-size: 16px;
     font-weight:600;
     white-space:nowrap;
     letter-spacing:1px;
@@ -64,7 +64,7 @@
 }
 
 .portfolio-right p{
-    font-size:22px;
+    font-size: 20px;
     line-height:1.7;
     color: rgb(202, 198, 198)!important;
 }
