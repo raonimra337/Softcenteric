@@ -123,12 +123,12 @@ function TeamPage() {
               </div>
             </SwiperSlide>
           ))}
-        </Swiper>
 
-        <div className="team-navigation">
-          <button className="nav-btn prev-btn">&#8592;</button>
-          <button className="nav-btn next-btn">&#8594;</button>
+          <div className="team-navigation">
+            <button className="nav-btn prev-btn">&#8592;</button>
+            <button className="nav-btn next-btn">&#8594;</button>
         </div>
+        </Swiper>
 
       </div>
     </section>

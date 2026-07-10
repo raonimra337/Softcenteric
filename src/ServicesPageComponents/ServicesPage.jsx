@@ -71,7 +71,7 @@ function ServicesPage() {
 
       <div className="container pt-4">
         {filteredServices.map((service, index) => (
-          <div className="service-item" key={index}>
+          <div className="service-item mb-4" key={index}>
             {/* Number */}
             <div className="service-number">
               {service.no}.
