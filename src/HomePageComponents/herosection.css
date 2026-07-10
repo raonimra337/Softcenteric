@@ -2,7 +2,6 @@
 */
 
 .homesection {
-  min-height: 100vh;
   overflow: hidden;
   position: relative;
 }
@@ -48,7 +47,7 @@
 }
 
 .homepage h1 {
-  font-size: 72px;
+  font-size: 62px;
   font-weight: 900;
   line-height: 1.2;
   color: white;
@@ -61,7 +60,7 @@
 
 .homepage p {
   color: var(--text);
-  font-size: 18px;
+  font-size: 16px;
   line-height: 1.9;
   max-width: 750px;
 }
@@ -69,7 +68,7 @@
 /* BUTTONS */
 
 .buttons {
-  margin-top: 20px;
+  margin-top: 15px;
 }
 
 .btn1 {
@@ -111,7 +110,7 @@
   }
 
   .homepage h1 {
-    font-size: 42px;
+    font-size: 40px;
     line-height: 1.4;
   }
 
