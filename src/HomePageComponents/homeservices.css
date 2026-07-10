@@ -2,8 +2,8 @@
 
 .services-carousel {
   position: relative;
-  margin: 0;
-  padding: 0;
+  margin: 0!important;
+  padding: 0!important;
   background: #0b0b0b;
 }
 
@@ -12,7 +12,6 @@
 .services-header {
   text-align: center;
   background: #0b0b0b !important;
-  margin: 0;
   padding: 50px 0;
 }
 

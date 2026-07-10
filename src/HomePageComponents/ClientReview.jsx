@@ -40,7 +40,7 @@ function ClientReview() {
             Client Testimonials
           </span>
 
-          <h2 className="review-title pt-4 pb-3">
+          <h2 className="review-title pt-3 pb-2">
             What Our <span>Clients Say</span>
           </h2>
 

@@ -1,5 +1,5 @@
 .client-review-section {
-  padding: 100px 0;
+  padding: 60px 0px;
   background: linear-gradient(180deg, #f8f6f1 0%, #ffffff 100%);
   position: relative;
   overflow: hidden;
@@ -30,7 +30,7 @@
 }
 
 .review-heading {
-  margin-bottom: 70px;
+  margin-bottom: 40px;
   position: relative;
   z-index: 2;
 }
@@ -49,7 +49,7 @@
 }
 
 .review-title {
-  font-size: 52px;
+  font-size: 42px;
   font-weight: 800;
   color: #1d1d1d;
 }
@@ -95,9 +95,8 @@
 }
 
 .quote-icon {
-  font-size: 60px;
+  font-size: 50px;
   color: #c99c49;
-  margin-bottom: 20px;
 }
 
 .review-text {
@@ -105,7 +104,7 @@
   font-size: 18px;
   line-height: 1.8;
   font-style: italic;
-  min-height: 120px;
+  min-height: 100px;
 }
 
 /* User */
@@ -119,8 +118,8 @@
 }
 
 .review-img {
-  width: 75px;
-  height: 75px;
+  width: 65px;
+  height: 65px;
   border-radius: 50%;
   object-fit: cover;
   border: 3px solid #c99c49;

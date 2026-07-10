@@ -17,7 +17,7 @@ function HomeImpact() {
       image: health,
       title: "Healthcare Data Dashboard",
       desc:
-        "AI-driven analytics with real-time visualization and predictive metrics.",
+        "AI-Driven Analytics with the real-time visualization, management and predictive metrics.",
       tags: ["Analytics", "AI", "Security"],
     },
     {

@@ -90,7 +90,7 @@ function TrustedPartnerInfo() {
           {logos.map((logo, index) => (
             <SwiperSlide key={index}>
               <div className="circle-logo-card">
-                <img src={logo} alt="" />
+                <img src={logo} alt="logos" />
               </div>
             </SwiperSlide>
           ))}
@@ -106,7 +106,7 @@ function TrustedPartnerInfo() {
 
         <div className="digital-section text-center">
 
-          <h2>
+          <h2 className="mb-4">
             Let's Build Digital Experiences that
             <span> Inspire & Empower</span>
           </h2>

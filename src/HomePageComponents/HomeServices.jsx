@@ -63,7 +63,7 @@ const services = [
 function HomeServices() {
 return (
   <section className="services-carousel">
-    <div className="services-header">
+    <div className="services-header mb-0">
       <h2>Our
         <span> Services</span>
       </h2>

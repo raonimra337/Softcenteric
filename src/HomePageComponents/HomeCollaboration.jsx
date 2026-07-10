@@ -55,7 +55,7 @@ function HomeCollaboration() {
             Collaboration That Fits You
           </span>
 
-          <h2 className="collaboration-title pt-5 pb-3">
+          <h2 className="collaboration-title pt-4 pb-2">
             Collaboration Models <span>Built for Success</span>
           </h2>
 
@@ -97,7 +97,7 @@ function HomeCollaboration() {
                     to="/contact"
                     target="_parent"
                   >
-                    <button className="collaboration-btn p-2 ps-3 pe-3 rounded-5 fw-semibold">  
+                    <button className="collaboration-btn rounded-5 fw-semibold">  
                       Get in Touch     
                     </button>
                   </Link>
