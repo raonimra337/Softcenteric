@@ -53,7 +53,7 @@
   background: transparent;
   border: none;
   border-bottom: 1px solid rgba(255,255,255,.3);
-  padding: 15px 0;
+  padding: 15px 20px;
   color: #fff;
 }
 
@@ -67,6 +67,26 @@
   outline: none;
   border-color: #c89b4a;
 }
+
+/* Remove Chrome Autofill Blue Background */
+.contact-form input:-webkit-autofill,
+.contact-form input:-webkit-autofill:hover,
+.contact-form input:-webkit-autofill:focus,
+.contact-form textarea:-webkit-autofill,
+.contact-form textarea:-webkit-autofill:hover,
+.contact-form textarea:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px rgba(255,255,255,0.05) inset !important;
+  box-shadow: 0 0 0 1000px rgba(255,255,255,0.05) inset !important;
+
+  -webkit-text-fill-color: #ffffff !important;
+  color: #ffffff !important;
+
+  border-bottom: 1px solid #c89b4a !important;
+
+  caret-color: #ffffff;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
 
 .submit-btn {
   background: #c89b4a;

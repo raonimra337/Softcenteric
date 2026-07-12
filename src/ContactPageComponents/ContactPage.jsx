@@ -88,6 +88,7 @@ function ContactPage() {
                       type="text"
                       name="from_name"
                       placeholder="Full Name"
+                      className="text-capitalize"
                       required
                     />
                   </div>
@@ -114,6 +115,7 @@ function ContactPage() {
                       type="text"
                       name="subject"
                       placeholder="Subject"
+                      className="text-capitalize"
                     />
                   </div>
 
@@ -122,6 +124,7 @@ function ContactPage() {
                       rows="5"
                       name="message"
                       placeholder="Your Message"
+                      className="text-capitalize"
                       required
                     ></textarea>
                   </div>

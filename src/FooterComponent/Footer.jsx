@@ -1,6 +1,7 @@
 import "./footer.css";
 
 import { Link } from 'react-router-dom'
+import { useState } from "react";
 
 import {
   FaFacebookF,
@@ -10,6 +11,33 @@ import {
 } from "react-icons/fa";
 
 function Footer() {
+  const [email, setEmail] = useState("");
+
+    const handleSubscribe = (e) => {
+      e.preventDefault();
+
+      // Email empty
+      if (!email.trim()) {
+        alert("Please Enter Your Email Address.");
+        return;
+      }
+
+      // Email validation
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      if (!emailRegex.test(email)) {
+        alert("Please Enter a Valid Email Address.");
+        return;
+      }
+
+      // Success
+      alert("Thank's for Subscribing!");
+
+      // Clear input
+      setEmail("");
+    
+    }; 
+
   return (
     <footer className="footer-section">
 
@@ -141,13 +169,18 @@ function Footer() {
               <h4>Stay Updated</h4>
 
               <div className="newsletter-box">
-                <input
-                  type="email"
-                  placeholder="Enter your email"
-                />
+                <form onSubmit={handleSubscribe}>
+                  <input
+                    type="email"
+                    placeholder="Enter Your Email Address"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                  />
 
-                <button>Subscribe</button>
+                  <button type="submit">Subscribe</button>
+                </form>
               </div>
+
             </div>
           </div>
 
