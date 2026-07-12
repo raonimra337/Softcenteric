@@ -90,11 +90,11 @@
 }
 
 .service-icon img {
-  width: 75px;
-  height: 75px;
+  width: 100px;
+  height: 100px;
   object-fit: contain;
   padding: 1px;
-  border: 2px solid #C89B4A;
+  border: 3px solid #C89B4A;
   border-radius: 50%;
   transition: all 0.4s ease;
 }

@@ -72,63 +72,74 @@ function TeamPage() {
           </p>
         </div>
 
-        <Swiper
-          modules={[Navigation, Autoplay]}
-          spaceBetween={25}
-          slidesPerView={4}
-          loop={true}
-          autoplay={{
-            delay: 3000,
-            disableOnInteraction: false,
-          }}
-          navigation={{
-            prevEl: ".prev-btn",
-            nextEl: ".next-btn",
-          }}
-          breakpoints={{
-            0: {
-              slidesPerView: 1,
-            },
-            768: {
-              slidesPerView: 2,
-            },
-            992: {
-              slidesPerView: 4,
-            },
-          }}
-        >
-          {teamMembers.map((member, index) => (
-            <SwiperSlide key={index}>
-              <div className="team-card">
+        <div className="team-slider-wrapper">
 
-                <div className="image-box rounded-5">
-                  <img src={member.image} alt={member.name} />
+          <button className="nav-btn prev-btn">
+            &#8592;
+          </button>
+
+          <Swiper
+            modules={[Navigation, Autoplay]}
+            spaceBetween={25}
+            slidesPerView={4}
+            loop={true}
+            autoplay={{
+              delay: 3000,
+              disableOnInteraction: false,
+            }}
+            navigation={{
+              prevEl: ".prev-btn",
+              nextEl: ".next-btn",
+            }}
+            breakpoints={{
+              0: {
+                slidesPerView: 1,
+              },
+              768: {
+                slidesPerView: 2,
+              },
+              992: {
+                slidesPerView: 4,
+              },
+            }}
+          >
+
+            {teamMembers.map((member, index) => (
+              <SwiperSlide key={index}>
+                <div className="team-card">
+
+                  <div className="image-box rounded-5">
+                    <img src={member.image} alt={member.name} />
+                  </div>
+
+                  <div className="team-info">
+                    <span>{member.role}</span>
+                    <h3>{member.name}</h3>
+
+                    <Link
+                      to={member.linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <button className="profile-btn">
+                        VIEW PROFILE
+                      </button>
+                    </Link>
+
+                  </div>
+
                 </div>
+              </SwiperSlide>
+            ))}
 
-                <div className="team-info">
-                  <span>{member.role}</span>
-                  <h3>{member.name}</h3>
+          </Swiper>
 
-                  <Link 
-                    to={member.linkedin} 
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <button className="profile-btn">
-                      VIEW PROFILE
-                    </button>
-                  </Link>
-                </div>
 
-              </div>
-            </SwiperSlide>
-          ))}
+          <button className="nav-btn next-btn">
+            &#8594;
+          </button>
 
-          <div className="team-navigation">
-            <button className="nav-btn prev-btn">&#8592;</button>
-            <button className="nav-btn next-btn">&#8594;</button>
         </div>
-        </Swiper>
 
       </div>
     </section>

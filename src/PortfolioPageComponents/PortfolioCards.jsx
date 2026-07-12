@@ -50,15 +50,15 @@ function PortfolioCards() {
     activeCategory === "All Projects"
       ? portfolioData
       : portfolioData.filter(
-          (project) => project.category === activeCategory
-        );
+        (project) => project.category === activeCategory
+      );
 
   return (
     <section className="portfolio-section">
       <div className="container">
 
         <div className="portfolio-heading">
-          <span className="p-2 rounded-5">OUR WORK</span>
+          <span className="rounded-5">OUR WORK</span>
           <h2>Featured Portfolio</h2>
           <p>
             Explore some of our latest software, AI, web and hardware projects
@@ -70,9 +70,8 @@ function PortfolioCards() {
           {categories.map((cat) => (
             <button
               key={cat}
-              className={`filter-btn ${
-                activeCategory === cat ? "active" : ""
-              }`}
+              className={`filter-btn ${activeCategory === cat ? "active" : ""
+                }`}
               onClick={() => {
                 const slug = categoryToSlug[cat];
                 navigate(slug ? `/portfolio/${slug}` : "/portfolio");
@@ -91,7 +90,7 @@ function PortfolioCards() {
                 <img src={project.image} alt={project.title} />
               </div>
 
-              <div className="portfolio-content">
+              <div className="portfolio-content mb-2">
 
                 <span className="project-category">
                   {project.category}
@@ -107,11 +106,20 @@ function PortfolioCards() {
                   ))}
                 </div>
 
-                <Link to="/">
-                  <button className="view-btn">
-                    View Project <FaArrowRight />
-                  </button>
-                </Link>
+                {
+                  project.link && (
+                    <Link
+                      to={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <button className="view-btn">
+                        View Project
+                        <FaArrowRight />
+                      </button>
+                    </Link>
+                  )
+                }
 
               </div>
 
