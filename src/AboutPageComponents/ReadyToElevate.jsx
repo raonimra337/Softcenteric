@@ -9,7 +9,7 @@ function ReadyToElevate() {
 
       <div className="ready-overlay"></div>
 
-      <div className="container">
+      <div className="container-fluid">
 
         <div className="ready-content">
 
