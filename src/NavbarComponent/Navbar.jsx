@@ -84,10 +84,10 @@ function Navbar() {
                     <li>
                       <Link
                         className="nav-link dropdown-item nav-anim"
-                        to="/services/software-development"
+                        to="/services/web-development"
                         target="_parent"
                       >                        
-                        SOFTWARE DEVELOPMENT
+                        WEB DEVELOPMENT
                       </Link>
                     </li>
 

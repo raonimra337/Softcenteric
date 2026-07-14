@@ -5,7 +5,10 @@ import Navbar from "./NavbarComponent/Navbar";
 import Footer from "./FooterComponent/Footer";
 
 import Home from "./HomePageComponents/HeroSection";
+
 import ServicesPage from "./ServicesPageComponents/ServicesPage";
+import WebDevelopment from "./WebDevelopmentPage/WebDevelopment"
+
 import IndustriesPage from "./IndustriesPageComponents/IndustriesPage";
 import TeamPage from "./TeamPageComponents/TeamPage";
 import PortfolioPage from "./PortfolioPageComponents/PortfolioPage";
@@ -22,7 +25,11 @@ function App() {
 
         {/* Services */}
         <Route path="/services" element={<ServicesPage />} />
-        <Route path="/services/:serviceName" element={<ServicesPage />} />
+        
+        <Route 
+          path="/services/web-development" 
+          element={<WebDevelopment />} 
+        />
 
         {/* Industries */}
         <Route path="/industries" element={<IndustriesPage />} />
