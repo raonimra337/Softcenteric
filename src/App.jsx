@@ -8,6 +8,7 @@ import Home from "./HomePageComponents/HeroSection";
 
 import ServicesPage from "./ServicesPageComponents/ServicesPage";
 import WebDevelopment from "./WebDevelopmentPage/WebDevelopment"
+import SocialMediaMarketing from "./SocialMediaPage/SocialMediaMarketing"
 
 import IndustriesPage from "./IndustriesPageComponents/IndustriesPage";
 import TeamPage from "./TeamPageComponents/TeamPage";
@@ -29,6 +30,11 @@ function App() {
         <Route 
           path="/services/web-development" 
           element={<WebDevelopment />} 
+        />
+
+        <Route 
+          path="/services/social-media-marketing" 
+          element={<SocialMediaMarketing />} 
         />
 
         {/* Industries */}

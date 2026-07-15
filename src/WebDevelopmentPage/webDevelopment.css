@@ -89,28 +89,28 @@
 @media(max-width:768px){
 
     .web-development-intro{
-        padding:70px 20px;
+        padding:80px 30px;
+        
     }
-
 
     .web-dev h1{
-
-        font-size:34px;
-
+        font-size: 24px;
+        text-align: start;
     }
 
-
+    .web-dev p{
+        text-align: start;
+    }
     .web-dev-intro{
-
-        font-size:17px;
-
+        font-size:16px;
     }
-
 
     .web-dev-content h2{
-
         font-size:24px;
-
+        text-align: start;
+    }
+    .web-dev-content p{
+        font-size: 16px;
     }
 
 }

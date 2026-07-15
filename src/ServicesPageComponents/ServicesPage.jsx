@@ -13,11 +13,12 @@ function ServicesPage() {
 
   const services = [
     {
-      slug: "software-development",
+      slug: "web-development",
       no: "01",
-      title: "SOFTWARE DEVELOPMENT",
-      desc: "We build highly scalable websites, mobile apps, and business-ready software solutions tailored to your organization.",
+      title: "WEB DEVELOPMENT",
+      desc: "Exceptional websites go beyond design — they deliver powerful digital experiences.Softcentric creates custom web solutions with innovation, technology, and seamless performance.",
       icon: icon1,
+      link: "/services/web-development",
     },
     {
       slug: "product-development",
@@ -25,6 +26,7 @@ function ServicesPage() {
       title: "PRODUCT DEVELOPMENT",
       desc: "We ideate and engineer robust products, ensuring innovation and scalability throughout the development lifecycle.",
       icon: icon2,
+      link: "/services/product-development",
     },
     {
       slug: "digital-marketing",
@@ -32,6 +34,7 @@ function ServicesPage() {
       title: "DIGITAL MARKETING",
       desc: "Our result-driven digital marketing services help your brand drive engagement, increase visibility, and generate leads.",
       icon: icon3,
+      link: "/services/digital-marketing",
     },
     {
       slug: "ui-ux-design",
@@ -39,6 +42,7 @@ function ServicesPage() {
       title: "UI/UX DESIGN",
       desc: "Our creative team crafts intuitive, engaging, and user-centric digital experiences that elevate your brand identity.",
       icon: icon4,
+      link: "/services/ui-ux-design",
     },
     {
       slug: "quality-assurance",
@@ -46,6 +50,7 @@ function ServicesPage() {
       title: "QUALITY ASSURANCE",
       desc: "Ensure flawless software performance with our comprehensive testing and quality assurance services.",
       icon: icon5,
+      link: "/services/quality-assurance",
     },
     {
       slug: "cloud-solutions",
@@ -53,7 +58,17 @@ function ServicesPage() {
       title: "CLOUD SOLUTIONS",
       desc: "We help businesses leverage cloud technologies to improve scalability, reduce costs, and accelerate digital transformation.",
       icon: icon6,
+      link: "/services/cloud-solutions",
     },
+
+    {
+      slug: "social-media-marketing",
+      no: "07",
+      title: "SOCIAL MEDIA MARKETING",
+      desc: "We create result-driven social media strategies, engaging content, and targeted campaigns that boost brand visibility, audience engagement, and business growth.",
+      icon: icon4,
+      link: "/services/social-media-marketing",
+    }
   ];
 
   const filteredServices = serviceName
@@ -86,9 +101,8 @@ function ServicesPage() {
             <div className="service-content">
               <p>{service.desc}</p>
 
-              <Link 
-                to="/contact"
-                target="_parent"
+              <Link to={service.link}
+                target="_blank"
               >
                 <button className="discover-btn">
                   Reach Out
