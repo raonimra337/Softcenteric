@@ -1,0 +1,91 @@
+.logo-design-section {
+    background: #0f0f0f;
+    padding: 70px 8%;
+    position: relative;
+    overflow: hidden;
+}
+
+.logo-design-section::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    background: radial-gradient(circle,
+            rgba(212, 161, 59, .18),
+            transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+.logo-design-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+.logo-design-content h2 {
+    color: #fff;
+    font-size: 45px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.logo-design-content h2 span {
+    color: #D4A13B;
+}
+
+.logo-design-content p {
+    color: #bdbdbd;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    text-align: start;
+}
+
+.logo-design-content strong {
+    color: #D4A13B;
+}
+
+@media(max-width:992px) {
+
+    .logo-design-section {
+        padding: 90px 6%;
+    }
+
+    .logo-design-content h2 {
+        font-size: 46px;
+    }
+
+    .logo-design-content p {
+        font-size: 18px;
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .logo-design-section {
+        padding: 70px 5%;
+    }
+
+    .logo-design-content h2 {
+        font-size: 34px;
+    }
+
+    .logo-design-content p {
+        font-size: 16px;
+        text-align: left;
+        line-height: 1.8;
+    }
+
+    .logo-design-tag {
+        font-size: .75rem;
+        padding: 8px 18px;
+    }
+
+}

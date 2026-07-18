@@ -1,0 +1,154 @@
+.seoBenefit{
+    width:100%;
+    background:#000000;
+    color:#fff;
+    padding:100px 8%;
+    display:grid;
+    grid-template-columns:1fr 1.2fr;
+    gap:30px;
+}
+
+.seoBenefitLeft{
+    position:sticky;
+    top:100px;
+}
+
+.goldLine{
+    width:80px;
+    height:5px;
+    background:#D4A13B;
+    display:block;
+    margin-bottom:30px;
+}
+
+.seoBenefitLeft h2{
+    font-size:45px;
+    line-height:1.3;
+    font-weight:800;
+    margin-bottom:30px;
+}
+
+.seoBenefitLeft h2 span{
+    color:#D4A13B;
+}
+
+.seoBenefitLeft p{
+    color:#b3b3b3;
+    font-size:18px;
+    line-height:1.8;
+    max-width:400px;
+}
+
+.seoBenefitRight{
+    display:flex;
+    flex-direction:column;
+}
+
+.accordion{
+    border-bottom:1px solid #d4a13b;
+    padding:25px 0;
+    transition:.4s;
+}
+
+.accordion.active{
+    border-color:#D4A13B;
+}
+
+.accordionTitle{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    cursor:pointer;
+}
+
+.accordionTitle span{
+    color:#D4A13B;
+    font-size:34px;
+    font-weight:bold;
+    width:30px;
+}
+
+.accordionTitle h3{
+    color:#fff;
+    font-size:30px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.accordion:hover h3{
+    color:#D4A13B;
+}
+
+.accordionContent{
+    color:#b3b3b3;
+    margin-left:50px;
+    margin-top:20px;
+    line-height:1.9;
+    font-size:17px;
+    animation:fade .4s ease;
+}
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+        transform:translateY(-10px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@media(max-width:992px){
+
+.seoBenefit{
+grid-template-columns:1fr;
+gap:60px;
+}
+
+.seoBenefitLeft{
+position:relative;
+top:0;
+}
+
+.seoBenefitLeft h2{
+font-size:46px;
+}
+
+.accordionTitle h3{
+font-size:28px;
+}
+
+}
+
+@media(max-width:576px){
+
+.seoBenefit{
+padding:70px 6%;
+}
+
+.seoBenefitLeft h2{
+font-size:38px;
+}
+
+.seoBenefitLeft p{
+font-size:16px;
+}
+
+.accordionTitle{
+gap:12px;
+}
+
+.accordionTitle h3{
+font-size:22px;
+}
+
+.accordionContent{
+margin-left:35px;
+font-size:15px;
+}
+
+}

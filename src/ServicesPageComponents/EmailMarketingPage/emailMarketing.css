@@ -1,0 +1,84 @@
+/* section {
+    background: #111;
+    padding: 60px 0;
+} */
+
+/* .container-fluid {
+    padding: 0 8%;
+} */
+
+.emailContent {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.emailContent h2 {
+    font-size: 42px;
+    font-weight: 800;
+    max-width: 500px;
+    margin: auto;
+    line-height: 1.1;
+    color: #fff;
+    margin-bottom: 35px;
+}
+
+.emailContent h2 span {
+    color: #D4A13B;
+}
+
+.emailContent p {
+    color: #d7d7d7;
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+    text-align: start;
+    max-width: 650px;
+    margin: auto;
+}
+
+.emailContent strong {
+    color: #D4A13B;
+    font-weight: 700;
+}
+
+@media (max-width:992px) {
+
+    section {
+        padding: 90px 0;
+    }
+
+    .container-fluid {
+        padding: 0 6%;
+    }
+
+    .emailContent h2 {
+        font-size: 46px;
+    }
+
+    .emailContent p {
+        font-size: 18px;
+        line-height: 1.8;
+    }
+}
+
+@media (max-width:768px) {
+
+    section {
+        padding: 70px 0;
+    }
+
+    .container-fluid {
+        padding: 0 5%;
+    }
+
+    .emailContent h2 {
+        font-size: 34px;
+    }
+
+    .emailContent p {
+        font-size: 16px;
+        line-height: 1.8;
+        margin-bottom: 25px;
+    }
+}

@@ -1,0 +1,110 @@
+.logo-process {
+    background: #f8f8f8;
+    padding: 100px 8%;
+}
+
+.process-heading {
+    max-width: 550px;
+}
+
+.process-heading h2 {
+    font-size: 45px;
+    line-height: 1.1;
+    color: #bd913f;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+.process-heading span{
+    color: #111;
+}
+
+.process-heading p {
+    color: #272727;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.accordion-title {
+    width: 100%;
+    background: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 17px 50px;
+    font-size: 28px;
+    font-weight: 800;
+    cursor: pointer;
+    color: #1f1e1e;
+    text-align: left;
+    transition: .3s;
+}
+
+.accordion-title:hover {
+    color: #C89B4A;
+}
+
+.accordion-title span {
+    width: 28px;
+    font-size: 34px;
+    color: #C89B4A;
+}
+
+.accordion-content {
+    padding: 0 105px 20px;
+}
+
+.accordion-content p {
+    color: #333232;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+@media(max-width:992px) {
+
+    .process-heading h2 {
+        font-size: 46px;
+    }
+
+    .accordion-title {
+        font-size: 28px;
+    }
+
+    .accordion-content p {
+        font-size: 17px;
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .logo-process {
+        padding: 70px 5%;
+    }
+
+    .process-heading h2 {
+        font-size: 34px;
+    }
+
+    .process-heading p {
+        font-size: 16px;
+    }
+
+    .accordion-title {
+        font-size: 22px;
+        padding: 20px 0;
+    }
+
+    .accordion-title span {
+        font-size: 26px;
+    }
+
+    .accordion-content {
+        padding: 0 40px 25px;
+    }
+
+    .accordion-content p {
+        font-size: 15px;
+    }
+
+}

@@ -7,8 +7,14 @@ import Footer from "./FooterComponent/Footer";
 import Home from "./HomePageComponents/HeroSection";
 
 import ServicesPage from "./ServicesPageComponents/ServicesPage";
-import WebDevelopment from "./WebDevelopmentPage/WebDevelopment"
-import SocialMediaMarketing from "./SocialMediaPage/SocialMediaMarketing"
+
+import WebDevelopment from "./ServicesPageComponents/WebDevelopmentPage/WebDevelopment"
+import SocialMediaMarketing from "./ServicesPageComponents/SocialMediaPage/SocialMediaMarketing"
+import VideoCreation from "./ServicesPageComponents/VideoCreationPage/VideoCreation"
+import SEO from "./ServicesPageComponents/SearchEngineOptimization/SearchEngine"
+import LogoDesigning from "./ServicesPageComponents/LogoDesigningPage/LogoDesigning"
+import GraphicDesigning from "./ServicesPageComponents/GraphicDesigningPage/GraphicDesigning"
+import EmailMarketing from "./ServicesPageComponents/EmailMarketingPage/EmailMarketing"
 
 import IndustriesPage from "./IndustriesPageComponents/IndustriesPage";
 import TeamPage from "./TeamPageComponents/TeamPage";
@@ -23,35 +29,47 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
-
-        {/* Services */}
         <Route path="/services" element={<ServicesPage />} />
-        
+
         <Route 
           path="/services/web-development" 
           element={<WebDevelopment />} 
         />
-
         <Route 
           path="/services/social-media-marketing" 
           element={<SocialMediaMarketing />} 
         />
+        <Route 
+          path="/services/video-creation" 
+          element={<VideoCreation />} 
+        />
+        <Route 
+          path="/services/search-engine-optimization" 
+          element={<SEO />} 
+        />
 
-        {/* Industries */}
+        <Route 
+          path="/services/logo-designing" 
+          element={<LogoDesigning />} 
+        />
+
+        <Route 
+          path="/services/graphic-designing" 
+          element={<GraphicDesigning />} 
+        />
+
+        <Route 
+          path="/services/email-marketing" 
+          element={<EmailMarketing />} 
+        />
+
         <Route path="/industries" element={<IndustriesPage />} />
-
-        {/* Team */}
         <Route path="/team" element={<TeamPage />} />
-
-        {/* Portfolio */}
 
         <Route path="/portfolio" element={<PortfolioPage />} />
         <Route path="/portfolio/:category" element={<PortfolioPage />} />
 
-        {/* About */}
         <Route path="/about" element={<AboutPage />} />
-
-        {/* Contact */}
         <Route path="/contact" element={<ContactPage />} />
       </Routes>
 

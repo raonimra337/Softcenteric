@@ -1,0 +1,104 @@
+.creative-logo {
+    background: #111;
+    padding: 80px 8%;
+}
+
+.creative-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.creative-heading h2 {
+    color: #f3f1f1;
+    font-size: 55px;
+    margin-top: 12px;
+    font-weight: 800;
+}
+
+.logo-gallery {
+    display: flex;
+    gap: 8px;
+    height: 520px;
+}
+
+.logo-card {
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transition: flex .6s ease;
+}
+
+.logo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.logo-card:hover {
+    flex: 4;
+}
+
+.logo-gallery:hover .logo-card:not(:hover) {
+    flex: .8;
+}
+
+.logo-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, .45), transparent);
+    opacity: 0;
+    transition: .4s;
+}
+
+.logo-card:hover::before {
+    opacity: 1;
+}
+
+.logo-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Tablet */
+
+@media(max-width:992px) {
+
+    .logo-gallery {
+        height: 420px;
+    }
+
+    .creative-heading h2 {
+        font-size: 42px;
+    }
+
+}
+
+/* Mobile */
+
+@media(max-width:768px) {
+
+    .logo-gallery {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .logo-card {
+        height: 260px;
+        flex: none;
+    }
+
+    .logo-card:hover {
+        flex: none;
+    }
+
+    .logo-gallery:hover .logo-card:not(:hover) {
+        flex: none;
+    }
+
+    .creative-heading h2 {
+        font-size: 34px;
+    }
+
+}

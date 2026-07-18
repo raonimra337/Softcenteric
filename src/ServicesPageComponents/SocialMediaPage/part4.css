@@ -1,0 +1,103 @@
+.softServices {
+    background: #fff;
+    padding: 90px 0px;
+}
+
+.softHeading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.softHeading h2 {
+    font-size: 46px;
+    color: #221e1e;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.softHeading span {
+    color: #D4A13B;
+}
+
+.softHeading p {
+    color: #424141;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.softGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.softCard {
+    background: #fff;
+    border: 2px solid #D4A13B;
+    border-radius: 14px;
+    padding: 28px;
+    transition: .35s;
+    margin: 0px 10px;
+}
+
+.softCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(212, 175, 55, .25);
+}
+
+.softCard h4 {
+    color: #1a1616;
+    font-size: 22px;
+    margin-bottom: 14px;
+    font-weight: 800;
+}
+
+.softCard p {
+    color: #3a3737;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* Optional accent line */
+.softCard h4::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background: #D4A13B;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+@media(max-width:992px) {
+
+    .softGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .softHeading h2 {
+        font-size: 36px;
+    }
+}
+
+@media(max-width:576px) {
+
+    .softServices {
+        padding: 70px 20px;
+    }
+
+    .softHeading h2 {
+        font-size: 30px;
+    }
+
+    .softHeading p,
+    .softCard p {
+        font-size: 15px;
+    }
+
+    .softCard {
+        padding: 22px;
+    }
+}

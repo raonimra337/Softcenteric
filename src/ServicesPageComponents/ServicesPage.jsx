@@ -2,7 +2,7 @@ import "./servicesPage.css";
 import { Link, useParams } from "react-router-dom";
 
 import icon1 from "../assets/Services-images/software.png";
-import icon2 from "../assets/Services-images/product.png";
+import icon2 from "../assets/Services-images/marketing.png";
 import icon3 from "../assets/Services-images/marketing.png";
 import icon4 from "../assets/Services-images/uiux.png";
 import icon5 from "../assets/Services-images/qa.png";
@@ -20,17 +20,64 @@ function ServicesPage() {
       icon: icon1,
       link: "/services/web-development",
     },
+
     {
-      slug: "product-development",
+      slug: "social-media-marketing",
       no: "02",
-      title: "PRODUCT DEVELOPMENT",
-      desc: "We ideate and engineer robust products, ensuring innovation and scalability throughout the development lifecycle.",
-      icon: icon2,
-      link: "/services/product-development",
+      title: "SOCIAL MEDIA MARKETING",
+      desc: "We create result-driven social media strategies, engaging content, and targeted campaigns that boost brand visibility, audience engagement, and business growth.",
+      icon: icon4,
+      link: "/services/social-media-marketing",
+    },
+
+    {
+      slug: "video-creation",
+      no: "03",
+      title: "VIDEO CREATION",
+      desc: "We produce high-quality promotional, corporate, explainer, and social media videos that capture attention, strengthen your brand, and drive audience engagement.",
+      icon: icon4,
+      link: "/services/video-creation",
+    },
+
+    {
+      slug: "search-engine-optimization",
+      no: "04",
+      title: "SEARCH ENGINE OPTIMIZATION (SEO)",
+      desc: "We optimize your online presence with result-driven SEO strategies that improve search rankings, increase organic traffic, and help your business grow digitally.",
+      icon: icon1,
+      link: "/services/search-engine-optimization",
+
+    },
+
+    {
+      slug: "logo-designing",
+      no: "05",
+      title: "LOGO DESIGNING",
+      desc: "We optimize your online presence with result-driven SEO strategies that improve search rankings, increase organic traffic, and help your business grow digitally.",
+      icon: icon6,
+      link: "/services/logo-designing",
+    },
+
+    {
+      slug: "graphic-designing",
+      no: "05",
+      title: "GRAPHIC DESIGNING",
+      desc: "We create visually compelling designs, including logos, branding, marketing materials, and social media graphics that strengthen your brand identity and leave a lasting impression.",
+      icon: icon6,
+      link: "/services/graphic-designing",
+    },
+
+    {
+      slug: "email-marketing",
+      no: "06",
+      title: "EMAIL MARKETING",
+      desc: "We create targeted email marketing campaigns that engage your audience, nurture customer relationships, increase conversions, and drive measurable business growth.",
+      icon: icon6,
+      link: "/services/email-marketing",
     },
     {
       slug: "digital-marketing",
-      no: "03",
+      no: "04",
       title: "DIGITAL MARKETING",
       desc: "Our result-driven digital marketing services help your brand drive engagement, increase visibility, and generate leads.",
       icon: icon3,
@@ -38,7 +85,7 @@ function ServicesPage() {
     },
     {
       slug: "ui-ux-design",
-      no: "04",
+      no: "05",
       title: "UI/UX DESIGN",
       desc: "Our creative team crafts intuitive, engaging, and user-centric digital experiences that elevate your brand identity.",
       icon: icon4,
@@ -46,7 +93,7 @@ function ServicesPage() {
     },
     {
       slug: "quality-assurance",
-      no: "05",
+      no: "06",
       title: "QUALITY ASSURANCE",
       desc: "Ensure flawless software performance with our comprehensive testing and quality assurance services.",
       icon: icon5,
@@ -54,21 +101,12 @@ function ServicesPage() {
     },
     {
       slug: "cloud-solutions",
-      no: "06",
+      no: "07",
       title: "CLOUD SOLUTIONS",
       desc: "We help businesses leverage cloud technologies to improve scalability, reduce costs, and accelerate digital transformation.",
       icon: icon6,
       link: "/services/cloud-solutions",
     },
-
-    {
-      slug: "social-media-marketing",
-      no: "07",
-      title: "SOCIAL MEDIA MARKETING",
-      desc: "We create result-driven social media strategies, engaging content, and targeted campaigns that boost brand visibility, audience engagement, and business growth.",
-      icon: icon4,
-      link: "/services/social-media-marketing",
-    }
   ];
 
   const filteredServices = serviceName

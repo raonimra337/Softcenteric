@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050505;
+    color:#fff;
+    font-family:'Poppins',sans-serif;
+}
+
+.socialFaqSection{
+    padding:80px 12%;
+    background:#050505;
+}
+
+.socialFaqSection .container{
+    max-width:1100px;
+    margin:auto;
+}
+
+.socialFaqHeading{
+    font-size:54px;
+    font-weight:700;
+    line-height:1.2;
+    color:#D4A13B;
+    margin-bottom:25px;
+}
+
+.socialFaqIntro{
+    color:#cfcfcf;
+    line-height:1.8;
+    font-size:17px;
+    margin-bottom:45px;
+    max-width:900px;
+}
+
+.socialFaqWrapper{
+    border-top:1px solid #D4A13B;
+}
+
+.socialFaqItem{
+    border-bottom:1px solid #D4A13B;
+}
+
+.socialFaqButton{
+    width:100%;
+    background:none;
+    border:none;
+    color:#fff;
+    font-size:24px;
+    font-weight:600;
+    text-align:left;
+    padding:22px 0;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    transition:.3s;
+}
+
+.socialFaqButton:hover{
+    color:#D4A13B;
+}
+
+.socialFaqIcon{
+    color:#D4A13B;
+    font-size:30px;
+    margin-right:18px;
+    width:35px;
+    text-align:center;
+    flex-shrink:0;
+}
+
+.socialFaqContent{
+    padding:0 0 25px 55px;
+    animation:socialFade .3s ease;
+}
+
+.socialFaqContent p{
+    color:#bfbfbf;
+    line-height:1.8;
+    font-size:17px;
+}
+
+@keyframes socialFade{
+    from{
+        opacity:0;
+        transform:translateY(-8px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:768px){
+
+    .socialFaqSection{
+        padding:60px 20px;
+    }
+
+    .socialFaqHeading{
+        font-size:34px;
+    }
+
+    .socialFaqIntro{
+        font-size:15px;
+    }
+
+    .socialFaqButton{
+        font-size:18px;
+    }
+
+    .socialFaqIcon{
+        font-size:24px;
+        width:28px;
+        margin-right:14px;
+    }
+
+    .socialFaqContent{
+        padding-left:42px;
+    }
+
+    .socialFaqContent p{
+        font-size:15px;
+    }
+
+}

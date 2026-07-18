@@ -24,7 +24,7 @@ function Navbar() {
           </Link>
 
           {/* TOGGLER RIGHT */}
-          <button 
+          <button
             className="navbar-toggler toggle-anim"
             data-bs-toggle="offcanvas"
             data-bs-target="#sidebar"
@@ -45,10 +45,10 @@ function Navbar() {
                   width="36"
                   className="me-2"
                 />
-                  Softcentric
+                Softcentric
               </Link>
 
-              <button 
+              <button
                 className="btn-close btn-close-white toggle-anim shadow border-0"
                 data-bs-dismiss="offcanvas"
               >
@@ -57,13 +57,13 @@ function Navbar() {
 
             <div className="offcanvas-body pt-2 align-items-center">
               <ul className="navbar-nav gap-2 mx-auto nav-stagger">
-            
+
                 <li className="nav-item">
                   <Link
                     className="nav-link text-white nav-anim"
                     to="/"
                     target="_parent"
-                  >                        
+                  >
                     Home
                   </Link>
                 </li>
@@ -75,8 +75,8 @@ function Navbar() {
                     target="_parent"
                     className="nav-link d-flex align-items-center gap-2 nav-anim"
                   >
-                    Services 
-                      <FaChevronDown size={12} />
+                    Services
+                    <FaChevronDown size={12} />
                   </Link>
 
                   <ul className="dropdown-menu">
@@ -86,18 +86,68 @@ function Navbar() {
                         className="nav-link dropdown-item nav-anim"
                         to="/services/web-development"
                         target="_parent"
-                      >                        
+                      >
                         WEB DEVELOPMENT
                       </Link>
                     </li>
 
                     <li>
                       <Link
-                      className="nav-link dropdown-item nav-anim"
-                      to="/services/social-media-marketing"
-                      target="_parent"
+                        className="nav-link dropdown-item nav-anim"
+                        to="/services/social-media-marketing"
+                        target="_parent"
                       >
                         SOCIAL MEDIA MARKETING
+                      </Link>
+                    </li>
+
+                    <li>
+                      <Link
+                        className="nav-link dropdown-item nav-anim"
+                        to="/services/video-creation"
+                        target="_parent"
+                      >
+                        VIDEO CREATION
+                      </Link>
+                    </li>
+
+                    <li>
+                      <Link
+                        className="nav-link dropdown-item nav-anim"
+                        to="/services/search-engine-optimization"
+                        target="_parent"
+                      >
+                        SEO
+                      </Link>
+                    </li>
+
+                    <li>
+                      <Link
+                        className="nav-link dropdown-item nav-anim"
+                        to="/services/logo-designing"
+                        target="_parent"
+                      >
+                        Logo Designing
+                      </Link>
+                    </li>
+
+                    <li>
+                      <Link
+                        className="nav-link dropdown-item nav-anim"
+                        to="/services/graphic-designing"
+                        target="_parent"
+                      >
+                        Graphic Designing
+                      </Link>
+                    </li>
+
+                    <li>
+                      <Link
+                        className="nav-link dropdown-item nav-anim"
+                        to="/services/email-marketing"
+                        target="_parent"
+                      >
+                        Email Marketing
                       </Link>
                     </li>
 
@@ -120,7 +170,7 @@ function Navbar() {
                         UI/UX DESIGN
                       </Link>
                     </li>
-  
+
                     <li>
                       <Link
                         className="nav-link dropdown-item nav-anim"
@@ -130,7 +180,7 @@ function Navbar() {
                         QUALITY ASSURANCE
                       </Link>
                     </li>
-   
+
                     <li>
                       <Link
                         className="nav-link dropdown-item nav-anim"
@@ -160,7 +210,7 @@ function Navbar() {
                     to="/team"
                     target="_parent"
                     className="nav-link text-white nav-anim"
-                    
+
                   >
                     Team
                   </Link>
@@ -173,8 +223,8 @@ function Navbar() {
                     target="_parent"
                     className="nav-link d-flex align-items-center gap-2 nav-anim"
                   >
-                    Portfolio 
-                      <FaChevronDown size={12} />
+                    Portfolio
+                    <FaChevronDown size={12} />
                   </Link>
 
                   <ul className="dropdown-menu">
@@ -191,9 +241,9 @@ function Navbar() {
 
                     <li>
                       <Link
-                      className="nav-link dropdown-item nav-anim"
-                      to="/portfolio/hardware"
-                      target="_parent"
+                        className="nav-link dropdown-item nav-anim"
+                        to="/portfolio/hardware"
+                        target="_parent"
                       >
                         Hardware (Arduino UNO)
                       </Link>
@@ -218,7 +268,7 @@ function Navbar() {
                         Networking & System Design
                       </Link>
                     </li>
-  
+
                     <li>
                       <Link
                         className="nav-link dropdown-item nav-anim"
@@ -228,7 +278,7 @@ function Navbar() {
                         Full Stack Web Apps
                       </Link>
                     </li>
-   
+
                     <li>
                       <Link
                         className="nav-link dropdown-item nav-anim"
@@ -238,7 +288,7 @@ function Navbar() {
                         Laravel & PHP
                       </Link>
                     </li>
-  
+
                     <li>
                       <Link
                         className="nav-link dropdown-item nav-anim"
@@ -248,7 +298,7 @@ function Navbar() {
                         Corporate & SaaS Platforms
                       </Link>
                     </li>
-      
+
                     <li>
                       <Link
                         className="nav-link dropdown-item nav-anim"
@@ -268,19 +318,19 @@ function Navbar() {
                     to="/about"
                     target="_parent"
                     className="nav-link text-white nav-anim"
-                    
+
                   >
                     About
                   </Link>
                 </li>
-              </ul>     
+              </ul>
 
               <ul className="btn-contact align-items-center">
                 <Link
                   to="/contact"
                   target="_parent"
                   className="nav-link p-0 ms-auto"
-                  
+
                 >
                   Contact Us
                 </Link>
