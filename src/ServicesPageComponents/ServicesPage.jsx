@@ -1,12 +1,12 @@
 import "./servicesPage.css";
 import { Link, useParams } from "react-router-dom";
 
-import icon1 from "../assets/Services-images/software.png";
-import icon2 from "../assets/Services-images/marketing.png";
-import icon3 from "../assets/Services-images/marketing.png";
-import icon4 from "../assets/Services-images/uiux.png";
-import icon5 from "../assets/Services-images/qa.png";
-import icon6 from "../assets/Services-images/cloud.png";
+import icon1 from "../assets/Services-icons/software.png";
+// import icon2 from "../assets/Services-icons/marketing.png";
+import icon3 from "../assets/Services-icons/marketing.png";
+import icon4 from "../assets/Services-icons/uiux.png";
+import icon5 from "../assets/Services-icons/qa.png";
+import icon6 from "../assets/Services-icons/cloud.png";
 
 function ServicesPage() {
   const { serviceName } = useParams();

@@ -1,10 +1,10 @@
 
 import "./work.css";
 
-import work1 from "../../assets/Services-icons/wd.png";
-import work2 from "../../assets/Services-icons/wd1.png";
-import work3 from "../../assets/Services-icons/wd.png";
-import work4 from "../../assets/Services-icons/wd1.png";
+import work1 from "../../assets/Services-images/wd.png";
+import work2 from "../../assets/Services-images/wd1.png";
+import work3 from "../../assets/Services-images/wd.png";
+import work4 from "../../assets/Services-images/wd1.png";
 
 const projects = [
     {
