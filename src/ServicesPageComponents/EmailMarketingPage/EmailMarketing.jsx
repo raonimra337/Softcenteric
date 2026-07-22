@@ -1,13 +1,12 @@
-// import EmailCampaign from "./EmailCampaign";
+import EmailCampaign from "./EmailCampaign";
 import "./emailMarketing.css";
-// import EmailPart2 from "./EmailPart2";
-// import EmailQA from "./EmailQA";
+import EmailPart2 from "./EmailPart2";
+import EmailQA from "./EmailQA";
 
 function EmailMarketing() {
   return (
     <section>
-
-      <div className="container-fluid">
+      <div className="container-fluid p-0">
 
         <div className="emailContent">
 
@@ -29,13 +28,11 @@ function EmailMarketing() {
           </p>
 
         </div>
-
       </div>
 
-      {/* <EmailPart2 />
+      <EmailPart2 />
       <EmailCampaign />
-      <EmailQA /> */}
-
+      <EmailQA />
     </section>
   );
 }

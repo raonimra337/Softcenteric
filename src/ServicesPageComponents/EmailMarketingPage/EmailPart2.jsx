@@ -6,10 +6,10 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-import seo1 from "../../assets/Services-images/seo1.png";
-import seo2 from "../../assets/Services-images/seo2.png";
-import seo3 from "../../assets/Services-images/seo3.png";
-import seo4 from "../../assets/Services-images/seo4.png";
+import seo1 from "../../assets/Services-icons/seo1.png";
+import seo2 from "../../assets/Services-icons/seo2.png";
+import seo3 from "../../assets/Services-icons/seo3.png";
+import seo4 from "../../assets/Services-icons/seo4.png";
 
 const process = [
   {

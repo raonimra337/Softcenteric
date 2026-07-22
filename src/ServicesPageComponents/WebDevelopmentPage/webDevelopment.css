@@ -1,4 +1,4 @@
-.web-development-intro {
+#web-development-intro {
 
     background: #0B0B0B;
     padding: 140px 20px 70px;
@@ -8,7 +8,7 @@
 
 }
 
-.web-development-intro::before {
+#web-development-intro::before {
 
     content: "";
     position: absolute;
@@ -90,7 +90,7 @@
 
 @media(max-width:768px){
 
-    .web-development-intro{
+    #web-development-intro{
         padding:70px 20px;
     }
 
@@ -102,7 +102,7 @@
     }
 
 
-    .web-dev-intro{
+    #web-development-intro{
 
         font-size:17px;
 

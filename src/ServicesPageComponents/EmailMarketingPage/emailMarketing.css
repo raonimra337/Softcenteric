@@ -1,26 +1,16 @@
-/* section {
-    background: #111;
-    padding: 60px 0;
-} */
-
-/* .container-fluid {
-    padding: 0 8%;
-} */
-
 .emailContent {
-    max-width: 800px;
-    margin: auto;
+    background: #111;
+    padding: 180px 8% 80px;
     text-align: center;
 }
 
 .emailContent h2 {
+    max-width: 500px;
+    margin: 0 auto 35px;
     font-size: 42px;
     font-weight: 800;
-    max-width: 500px;
-    margin: auto;
     line-height: 1.1;
     color: #fff;
-    margin-bottom: 35px;
 }
 
 .emailContent h2 span {
@@ -28,13 +18,12 @@
 }
 
 .emailContent p {
+    max-width: 650px;
+    margin: 0 auto;
     color: #d7d7d7;
     font-size: 18px;
     line-height: 1.9;
-    margin-bottom: 35px;
-    text-align: start;
-    max-width: 650px;
-    margin: auto;
+    text-align: left;
 }
 
 .emailContent strong {
@@ -44,12 +33,8 @@
 
 @media (max-width:992px) {
 
-    section {
-        padding: 90px 0;
-    }
-
-    .container-fluid {
-        padding: 0 6%;
+    .emailContent {
+        padding: 90px 6%;
     }
 
     .emailContent h2 {
@@ -64,12 +49,8 @@
 
 @media (max-width:768px) {
 
-    section {
-        padding: 70px 0;
-    }
-
-    .container-fluid {
-        padding: 0 5%;
+    .emailContent {
+        padding: 70px 5%;
     }
 
     .emailContent h2 {
@@ -79,6 +60,5 @@
     .emailContent p {
         font-size: 16px;
         line-height: 1.8;
-        margin-bottom: 25px;
     }
 }
