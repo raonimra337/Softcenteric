@@ -1,12 +1,5 @@
 import "./portfolio.css";
-import PortfolioSlider from "./PortfolioSlider";
-import SliderTwo from "./SliderTwo";
-import SliderThree from "./SliderThree";
-import SliderFour from "./SliderFour";
-import SliderFive from "./SliderFive";
-import SliderSix from "./SliderSix";
-import SliderSeven from "./SliderSeven";
-import SliderEight from "./SliderEight";
+import PortfolioCards from "./PortfolioCards";
 
 function PortfolioPage() {
   return (
@@ -50,15 +43,8 @@ function PortfolioPage() {
         </div>
 
       </section>
-
-      < PortfolioSlider />
-      <SliderTwo />
-      <SliderThree />
-      <SliderFour />
-      <SliderFive />
-      <SliderSix />
-      <SliderSeven />
-      <SliderEight />
+      
+      <PortfolioCards />
     </>
   );
 }

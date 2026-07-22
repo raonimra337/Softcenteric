@@ -2,9 +2,7 @@
 
 .track-section {
   position: relative;
-  padding: 100px 0;
-  background: url("src/assets/HomePage-Images/c2.jpg") center/cover no-repeat;
-  min-height: 100vh;
+  padding: 70px 0;
   overflow: hidden;
 }
 
@@ -23,7 +21,7 @@
 /* Heading */
 
 .track-heading {
-  margin-bottom: 70px;
+  margin-bottom: 30px;
 }
 
 .track-badge {
@@ -38,18 +36,15 @@
 }
 
 .track-heading h2 {
-  color: #fff;
-  font-size: 58px;
-  font-weight: 700;
+  color: #d4a24c;
+  font-size: 43px;
+  font-weight: 800;
   margin-bottom: 20px;
-  font-family: "Playfair Display", serif;
 }
 
 .track-heading p {
   color: #bdbdbd;
-  font-size: 18px;
-  max-width: 650px;
-  margin: auto;
+  font-size: 16px;
 }
 
 /* Cards */
@@ -58,11 +53,10 @@
   background: rgba(15, 15, 15, 0.6);
   border: 1px solid rgba(212, 162, 76, 0.25);
   border-radius: 12px;
-  padding: 50px 20px;
+  padding: 20px 10px;
   text-align: center;
   backdrop-filter: blur(8px);
   transition: 0.4s ease;
-  height: 100%;
 }
 
 .track-card:hover {
@@ -72,8 +66,8 @@
 }
 
 .track-icon {
-  width: 90px;
-  height: 90px;
+  width: 60px;
+  height: 60px;
   margin: 0 auto 25px;
   border: 1px solid rgba(212, 162, 76, 0.5);
   border-radius: 50%;
@@ -81,20 +75,19 @@
   align-items: center;
   justify-content: center;
   color: #d4a24c;
-  font-size: 34px;
+  font-size: 24px;
 }
 
 .track-card h3 {
   color: #fff;
-  font-size: 55px;
+  font-size: 35px;
   font-weight: 700;
   margin-bottom: 10px;
-  font-family: "Playfair Display", serif;
 }
 
 .track-card p {
   color: #d4a24c;
-  font-size: 20px;
+  font-size: 18px;
   margin: 0;
 }
 
@@ -102,14 +95,28 @@
 
 @media (max-width: 991px) {
   .track-heading h2 {
-    font-size: 40px;
+    font-size: 35px;
   }
 
   .track-card {
-    padding: 40px 15px;
+    padding: 20px 0px;
   }
 
   .track-card h3 {
-    font-size: 42px;
+    font-size: 30px;
+  }
+
+  .track-card p{
+    font-size: 16px;
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 576px) {
+  .track-card{
+    margin: 0px 20px;
+  }
+  .track-heading p{
+    padding: 0px 20px;
   }
 }

@@ -40,7 +40,7 @@ function ClientReview() {
             Client Testimonials
           </span>
 
-          <h2 className="review-title pt-4 pb-3">
+          <h2 className="review-title pt-3 pb-2">
             What Our <span>Clients Say</span>
           </h2>
 
@@ -55,7 +55,7 @@ function ClientReview() {
             <div className="col-lg-4 col-md-6" key={index}>
               <div className="review-card">
 
-                <FaQuoteLeft className="quote-icon pb-3" />
+                <FaQuoteLeft className="quote-icon pb-4 mb-0" />
 
                 <p className="review-text">
                   "{item.review}"

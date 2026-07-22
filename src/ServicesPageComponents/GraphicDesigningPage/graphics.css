@@ -1,0 +1,81 @@
+.graphicContent {
+
+    background: #000000;
+    padding: 180px 8% 80px;
+    text-align: center;
+
+}
+
+
+.graphicContent h2 {
+
+    max-width: 550px;
+    margin: 0 auto 35px;
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #fff;
+
+}
+
+.graphicContent h2 span {
+    color: #D4A13B;
+}
+
+.graphicContent p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #d7d7d7;
+    font-size: 18px;
+    line-height: 1.9;
+    text-align: left;
+
+}
+
+.graphicContent strong {
+
+    color: #D4A13B;
+    font-weight: 700;
+
+}
+
+@media(max-width:992px) {
+    .graphicContent {
+        padding: 90px 6%;
+    }
+
+    .graphicContent h2 {
+        font-size: 46px;
+    }
+
+    .graphicContent p {
+        font-size: 18px;
+        line-height: 1.8;
+    }
+}
+@media(max-width:768px) {
+    .graphicContent {
+        padding: 70px 5%;
+    }
+
+    .graphicContent h2 {
+        font-size: 34px;
+    }
+
+    .graphicContent p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+}
+@media(max-width:480px) {
+   .graphicContent h2 {
+        font-size: 28px;
+    }
+    .graphicContent p {
+
+        font-size: 15px;
+        line-height: 1.7;
+
+    }
+
+}

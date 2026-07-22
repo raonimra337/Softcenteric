@@ -1,7 +1,6 @@
 .home-collaboration {
   position: relative;
-  padding: 100px 0;
-  background: darkgray;
+  padding: 100px;
   overflow: hidden;
 }
 
@@ -27,7 +26,7 @@
 
 .collaboration-badge {
   display: inline-block;
-  padding: 12px 28px;
+  padding: 12px 20px;
   border: 1px solid rgba(212, 162, 76, 0.5);
   border-radius: 40px;
   background: transparent;
@@ -38,10 +37,9 @@
 }
 
 .collaboration-title {
-  font-size: 62px;
+  font-size: 50px;
   font-weight: 700;
   color: #fff;
-  font-family: "Playfair Display", serif;
 }
 
 .collaboration-title span {
@@ -56,16 +54,17 @@
   line-height: 1.8;
 }
 
-/* ================= CARDS ================= */
+/* CARDS */
 
 .collaboration-card {
+  margin-top: -5%;
   position: relative;
   background: rgba(10, 10, 10, 0.88);
   border: 2px solid rgba(212, 162, 76, 0.25);
   border-radius: 18px;
   overflow: hidden;
   transition: 0.4s ease;
-  height: 100%;
+  height: 98%;
   backdrop-filter: blur(10px);
 }
 
@@ -77,19 +76,19 @@
 
 .collaboration-image {
   width: 100%;
-  height: 220px;
+  height: 200px;
   object-fit: cover;
   opacity: 0.75;
 }
 
 .collaboration-content {
   position: relative;
-  padding: 50px 25px 40px;
+  padding: 30px 25px 60px 25px;
 }
 
 .collaboration-icon {
-  width: 75px;
-  height: 75px;
+  width: 65px;
+  height: 65px;
   border-radius: 50%;
   background: #111;
   color: #d4a24c;
@@ -100,7 +99,7 @@
   justify-content: center;
 
   position: absolute;
-  top: -48px;
+  top: -38px;
   left: 50%;
   transform: translateX(-50%);
 
@@ -121,7 +120,7 @@
   width: 70px;
   height: 3px;
   background: #d4a24c;
-  margin: 0 auto 20px;
+  margin: 0 auto 15px;
 }
 
 .collaboration-content ul {
@@ -147,35 +146,24 @@
   font-size: 22px;
 }
 
-.collaboration-arrow {
-  position: absolute;
-  right: 15px;
-  bottom: 13px;
-
-  width: 40px;
-  height: 40px;
-
+.collaboration-btn{
   border: 1px solid #d4a24c;
-  border-radius: 50%;
-
   background: transparent;
   color: #d4a24c;
-  font-size: 18px;
+  font-size: 14px;
+  padding: 10px 20px;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  transition: 0.5s ease;
 
-  transition: 0.3s ease;
 }
 
-.collaboration-arrow:hover {
+.collaboration-btn:hover {
   background: #d4a24c;
-  color: #111;
-  transform: rotate(-45deg);
-}
+  color: #fff;
+  transform: translateY(-8px);
+} 
 
-/* ================= RESPONSIVE ================= */
+/* RESPONSIVE */
 
 @media (max-width: 991px) {
   .collaboration-title {
@@ -193,15 +181,17 @@
 
 @media (max-width: 576px) {
   .home-collaboration {
-    padding: 70px 15px;
+    padding: 60px 15px;
   }
 
   .collaboration-title {
-    font-size: 32px;
+    font-size: 30px;
+    padding: 0px 35px;
   }
 
   .collaboration-subtitle {
     font-size: 15px;
+    padding: 0px 5px;
   }
 
   .collaboration-image {
@@ -209,6 +199,14 @@
   }
 
   .collaboration-content {
-    padding: 75px 25px 35px;
+    padding: 35px 25px 35px;
+  }
+
+  .collaboration-content {
+    padding: 30px 25px 60px 25px;
+  }
+
+  .collaboration-card{
+    margin: 0px 10px;
   }
 }

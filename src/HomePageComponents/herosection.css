@@ -2,7 +2,6 @@
 */
 
 .homesection {
-  min-height: 100vh;
   overflow: hidden;
   position: relative;
 }
@@ -48,20 +47,20 @@
 }
 
 .homepage h1 {
-  font-size: 72px;
+  font-size: 62px;
   font-weight: 900;
   line-height: 1.2;
-  color: var(--white);
+  color: white;
   margin-bottom: 30px;
 }
 
 .homepage h1 span {
-  color: var(--gold);
+  color: #c89a42;
 }
 
 .homepage p {
   color: var(--text);
-  font-size: 18px;
+  font-size: 16px;
   line-height: 1.9;
   max-width: 750px;
 }
@@ -69,11 +68,11 @@
 /* BUTTONS */
 
 .buttons {
-  margin-top: 20px;
+  margin-top: 15px;
 }
 
 .btn1 {
-  background: var(--gold);
+  background:#c89a42;
   color: #fff;
   padding: 15px 35px;
   border: none;
@@ -82,8 +81,8 @@
 
 .btn1:hover {
   background: transparent;
-  border: 1px solid var(--gold);
-  color: var(--gold);
+  border: 1px solid #c89a42;
+  color:  #c89a42;
 }
 
 .btn2 {
@@ -95,7 +94,7 @@
 }
 
 .btn2:hover {
-  background: var(--gold) !important;
+  background:  #c89a42!important;
   color: #000 !important;
   border-color: var(--gold) !important;
 }
@@ -111,7 +110,7 @@
   }
 
   .homepage h1 {
-    font-size: 42px;
+    font-size: 40px;
     line-height: 1.4;
   }
 

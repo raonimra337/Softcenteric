@@ -5,15 +5,14 @@
 }
 
 /* CTA */
-
 .footer-cta {
-  padding: 90px 0;
+  padding: 50px 0;
   border-bottom: 1px solid rgba(212, 162, 76, 0.15);
 }
 
 .footer-cta h2 {
-  font-size: 56px;
-  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  font-weight: 700;
   margin-bottom: 20px;
 }
 
@@ -25,9 +24,9 @@
 }
 
 .footer-btn {
-  margin-top: 35px;
+  margin-top: 25px;
   border: none;
-  padding: 16px 40px;
+  padding: 13px 30px;
   border-radius: 50px;
   background: linear-gradient(45deg, #d4a24c, #b8860b);
   color: #fff;
@@ -45,6 +44,8 @@
 .footer-widget h4 {
   color: #d4a24c;
   margin-bottom: 25px;
+  font-weight: 700;
+  font-size: 25px;
 }
 
 .footer-widget p {
@@ -76,22 +77,28 @@
   display: flex;
   gap: 10px;
   flex-wrap: wrap;
-  margin-top: 30px;
+  margin-top: 25px;
 }
 
 .footer-tags span {
-  padding: 8px 18px;
+  padding: 6px 15px;
   border-radius: 30px;
   border: 1px solid rgba(212, 162, 76, .4);
   color: #d4a24c;
+  font-weight: 500;
+}
+
+.footer-tags span:hover{
+  background-color: #b3863a;
+  color: #fff;
 }
 
 /* Newsletter */
 
-.newsletter-box {
+.newsletter-box form{
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 25px;
 }
 
 .newsletter-box input {
@@ -102,6 +109,18 @@
   border-radius: 50px;
   padding: 0 25px;
   outline: none;
+}
+
+.newsletter-box input:-webkit-autofill,
+.newsletter-box input:-webkit-autofill:hover,
+.newsletter-box input:-webkit-autofill:focus{
+  -webkit-box-shadow: 0 0 0 1000px rgba(255,255,255,0.05) inset !important;
+  box-shadow: 0 0 0 1000px rgba(255,255,255,0.05) inset !important;
+
+  -webkit-text-fill-color: #ffffff !important;
+  color: #ffffff !important;
+  caret-color: #ffffff;
+  transition: background-color 9999s ease-in-out 0s;
 }
 
 .newsletter-box button {
@@ -117,19 +136,19 @@
 
 .footer-bottom {
   text-align: center;
-  padding: 60px 0 30px;
+  padding: 50px 0 30px;
 }
 
 .social-icons {
   display: flex;
   justify-content: center;
   gap: 20px;
-  margin-bottom: 25px;
+  margin-bottom: 15px;
 }
 
 .social-icons a {
-  width: 50px;
-  height: 50px;
+  width: 40px;
+  height: 40px;
   border: 1px solid rgba(212, 162, 76, .4);
   border-radius: 50%;
   display: flex;
@@ -154,17 +173,130 @@
   color: #d4a24c;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 991px) {
 
-  .footer-cta h2 {
-    font-size: 38px;
+  .footer-cta {
+    padding: 45px 0;
+    text-align: center;
   }
 
-  .footer-section {
+  .footer-cta h2 {
+    font-size: 32px;
+  }
+
+  .footer-cta p {
+    font-size: 15px;
+    max-width: 100%;
+  }
+
+  .footer-widget {
+    margin-bottom: 40px;
+  }
+
+  .footer-widget h3,
+  .footer-widget h4 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .footer-widget p,
+  .footer-widget ul li a {
+    font-size: 15px;
+  }
+
+  .newsletter-box form {
+    gap: 18px;
+  }
+
+  .newsletter-box input,
+  .newsletter-box button {
+    height: 52px;
+  }
+
+  .footer-bottom {
+    padding: 40px 0 25px;
+  }
+
+}
+
+
+/* ===========================
+   Responsive (768px)
+=========================== */
+
+@media (max-width: 768px) {
+
+  .footer-cta {
+    padding: 40px 0;
+  }
+
+  .footer-cta h2 {
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  .footer-cta p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0px 20px;
+  }
+
+  .footer-btn {
+    width: 100%;
+    max-width: 260px;
+    padding: 14px 20px;
+  }
+
+  .footer-widget {
     text-align: center;
+    margin-bottom: 35px;
+  }
+
+  .footer-widget h3,
+  .footer-widget h4 {
+    font-size: 23px;
+  }
+
+  .footer-widget p{
+    margin: 0px 20px;
+  }
+
+  .footer-widget ul li {
+    margin-bottom: 12px;
   }
 
   .footer-tags {
     justify-content: center;
   }
+
+  .newsletter-box{
+    margin: 0px 20px;
+  }
+
+  .newsletter-box input,
+  .newsletter-box button {
+    width: 100%;
+    height: 50px;
+    font-size: 14px;
+  }
+
+  .social-icons {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .social-icons a {
+    width: 42px;
+    height: 42px;
+  }
+
+  .footer-bottom {
+    padding: 35px 0 20px;
+  }
+
+  .footer-bottom p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
 }

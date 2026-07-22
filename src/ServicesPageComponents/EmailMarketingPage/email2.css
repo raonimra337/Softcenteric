@@ -1,0 +1,271 @@
+.emailProcess {
+    background: #111;
+    padding: 150px 8%;
+    overflow: hidden;
+}
+
+.emailProcessHeading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 60px;
+}
+
+.emailProcessHeading h2 {
+    font-size: 40px;
+    color: #fff;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.emailProcessHeading h2 span {
+    color: #D4A13B;
+}
+
+.emailProcessHeading p {
+    color: #cfcfcf;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.processWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.processCard {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    padding: 20px 20px 15px;
+    background: #161616;
+    border: 1px solid rgba(212, 161, 59, .35);
+    border-radius: 18px;
+    transition: .35s ease;
+    overflow: hidden;
+}
+
+.processCard::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 5px;
+    height: 100%;
+    background: #D4A13B;
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: .4s;
+}
+
+.processCard:hover::before {
+    transform: scaleY(1);
+}
+
+.processCard:hover {
+    border-color: #D4A13B;
+    transform: translateY(-5px);
+}
+
+.processImage {
+    width: 65px;
+    min-width: 65px;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.processImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: .4s;
+
+    filter: brightness(0) saturate(100%) invert(73%) sepia(34%) saturate(730%) hue-rotate(355deg) brightness(96%) contrast(91%);
+}
+
+.processCard:hover .processImage img {
+    transform: scale(1.08) rotate(3deg);
+}
+
+.processContent {
+    flex: 1;
+}
+
+.processContent h3 {
+    color: #D4A13B;
+    font-size: 25px;
+    margin-bottom: 14px;
+    font-weight: 700;
+}
+
+.processContent p {
+    color: #d8d8d8;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.processNumber {
+    position: absolute;
+    right: 25px;
+    top: 38px;
+    font-size: 70px;
+    font-weight: 800;
+    color: rgba(212, 161, 59, .18);
+    user-select: none;
+}
+
+/* ================== 1200px ================== */
+
+@media (max-width:1200px) {
+
+    .emailProcess {
+        padding: 80px 6%;
+    }
+
+    .emailProcessHeading h2 {
+        font-size: 42px;
+    }
+
+    .processContent h3 {
+        font-size: 25px;
+    }
+
+}
+
+/* ================== 992px ================== */
+
+@media (max-width:992px) {
+
+    .emailProcess {
+        padding: 75px 6%;
+    }
+
+    .emailProcessHeading {
+        margin-bottom: 50px;
+    }
+
+    .emailProcessHeading h2 {
+        font-size: 38px;
+    }
+
+    .emailProcessHeading p {
+        font-size: 17px;
+    }
+
+    .processCard {
+        flex-direction: column;
+        gap: 22px;
+        padding: 28px;
+    }
+
+    .processNumber {
+        font-size: 52px;
+        top: 18px;
+        right: 18px;
+    }
+
+    .processContent h3 {
+        font-size: 23px;
+    }
+
+    .processContent p {
+        font-size: 16px;
+    }
+
+}
+
+/* ================== 768px ================== */
+
+@media (max-width:768px) {
+
+    .emailProcess {
+        padding: 70px 5%;
+    }
+
+    .emailProcessHeading {
+        margin-bottom: 40px;
+    }
+
+    .emailProcessHeading h2 {
+        font-size: 32px;
+    }
+
+    .emailProcessHeading p {
+        font-size: 16px;
+    }
+
+    .processCard {
+        padding: 24px;
+    }
+
+    .processImage {
+        width: 65px;
+        min-width: 65px;
+        height: 65px;
+    }
+
+    .processContent h3 {
+        font-size: 21px;
+    }
+
+    .processContent p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .processNumber {
+        font-size: 42px;
+    }
+
+}
+
+/* ================== 480px ================== */
+
+@media (max-width:480px) {
+
+    .emailProcess {
+        padding: 60px 5%;
+    }
+
+    .emailProcessHeading h2 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .emailProcessHeading p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .processCard {
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .processImage {
+        width: 55px;
+        min-width: 55px;
+        height: 55px;
+    }
+
+    .processContent h3 {
+        font-size: 19px;
+    }
+
+    .processContent p {
+        font-size: 14px;
+    }
+
+    .processNumber {
+        position: static;
+        margin-top: 15px;
+        font-size: 34px;
+        text-align: right;
+        color: rgba(212, 161, 59, .25);
+    }
+
+}

@@ -5,11 +5,11 @@ import WhyChoose from "./WhyChoose";
 
 function AboutPage() {
   return (
-    <section className="about-page">
+    <section>
 
       {/* HERO SECTION */}
       
-      <div className="container pb-5 mb-5">
+      <div className="container-fluid" id="about-page">
 
         <span className="section-badge">  
           ABOUT SOFTCENTERIC

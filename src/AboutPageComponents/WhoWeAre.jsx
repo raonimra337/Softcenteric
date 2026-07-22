@@ -30,12 +30,12 @@ function WhoWeAre() {
       number: "24/7",
       text: "Global Support",
     },
-  
+
   ];
 
   return (
     <section className="who-we-are">
-      <div className="container mb-5">
+      <div className="container-fluid">
         <div className="row align-items-center">
 
           {/* LEFT */}
@@ -47,38 +47,35 @@ function WhoWeAre() {
               <p className="text-dark">WHO WE ARE</p>
             </div>
 
-            <h1>
-              Driven by Purpose.
-              <br />
-              Built for <span>Impact.</span>
-            </h1>
+            <div className="pt-2">
+              <h1>
+                Driven by Purpose.
+                <br />
+                Built for <span>Impact.</span>
+              </h1>
 
-            <p className="description text-dark">
-              SoftCenteric is a team of visionary engineers, designers,
-              and innovators dedicated to delivering top-tier digital
-              experiences. We partner with startups and enterprises to
-              build impactful, scalable, and user-centered products.
-            </p>
+              <p className="description text-dark">
+                SoftCenteric is a team of visionary engineers, designers,
+                and innovators dedicated to delivering top-tier digital
+                experiences. We partner with startups and enterprises to
+                build impactful, scalable, and user-centered products.
+              </p>
 
-            <p className="description text-dark">
-              Collaboration, transparency, and continuous improvement
-              drive everything we do — ensuring that each project is a
-              success for our clients and their audiences.
-            </p>
+              <p className="description text-dark">
+                Collaboration, transparency, and continuous improvement
+                drive everything we do — ensuring that each project is a
+                success for our clients and their audiences.
+              </p>
 
-            <Link to = "/contact">
-              <button className="connect-btn mb-5">
-                Connect with Our Team →
-              </button>
-            </Link>
-
-            {/* Decorative Image */}
-
-            <img
-              src="src/assets/Services-icons/icon2.png"
-              alt="logo-shape"
-              className="shape p-4"
-            />
+              <Link
+                to="/contact"
+                target="_parent"
+              >
+                <button className="connect-btn">
+                  Connect with Our Team
+                </button>
+              </Link>
+            </div>
 
           </div>
 
@@ -87,8 +84,6 @@ function WhoWeAre() {
           <div className="col-lg-7">
 
             <div className="impact-heading">
-
-              <small>OUR IMPACT</small>
 
               <h2>
                 Results That Reflect Our Commitment

@@ -1,0 +1,191 @@
+.emailCampaign {
+    background: #f8f8f8;
+    padding: 100px 8%;
+}
+
+.campaignHeading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+.campaignHeading h2 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #1f1e1e;
+    margin-bottom: 18px;
+}
+
+.campaignHeading span {
+    color: #D4A13B;
+}
+
+.campaignHeading p {
+    color: #666;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.campaignGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.campaignCard {
+    background: #fff;
+    padding: 22px 28px 15px;
+    border-radius: 18px;
+    border: 1px solid rgba(212, 161, 59, .25);
+    transition: .35s;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.campaignCard:hover {
+    transform: translateY(-8px);
+    border-color: #D4A13B;
+    box-shadow: 0 18px 35px rgba(0, 0, 0, .08);
+}
+
+.campaignIcon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: rgba(212, 161, 59, .12);
+    color: #D4A13B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    margin: 0 auto 15px;
+    transition: .35s;
+}
+
+.campaignCard:hover .campaignIcon {
+    background: #D4A13B;
+    color: #fff;
+    transform: rotate(10deg);
+}
+
+.campaignCard h3 {
+    font-size: 26px;
+    color: #111;
+    margin-bottom: 16px;
+    font-weight: 700;
+}
+
+.campaignCard p {
+    color: #666;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/*=============1200=============*/
+
+@media(max-width:1200px) {
+
+    .campaignGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/*=============992=============*/
+
+@media(max-width:992px) {
+
+    .emailCampaign {
+        padding: 80px 6%;
+    }
+
+    .campaignHeading h2 {
+        font-size: 40px;
+    }
+
+    .campaignHeading p {
+        font-size: 17px;
+    }
+
+    .campaignCard h3 {
+        font-size: 24px;
+    }
+
+}
+
+/*=============768=============*/
+
+@media(max-width:768px) {
+
+    .emailCampaign {
+        padding: 70px 5%;
+    }
+
+    .campaignHeading {
+        margin-bottom: 45px;
+    }
+
+    .campaignHeading h2 {
+        font-size: 32px;
+    }
+
+    .campaignHeading p {
+        font-size: 16px;
+    }
+
+    .campaignGrid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .campaignCard {
+        padding: 28px 24px;
+    }
+
+    .campaignIcon {
+        width: 60px;
+        height: 60px;
+        font-size: 26px;
+    }
+
+    .campaignCard h3 {
+        font-size: 22px;
+    }
+
+    .campaignCard p {
+        font-size: 15px;
+    }
+
+}
+
+/*=============480=============*/
+
+@media(max-width:480px) {
+
+    .campaignHeading h2 {
+        font-size: 28px;
+    }
+
+    .campaignCard {
+        padding: 24px 20px;
+    }
+
+    .campaignIcon {
+        width: 55px;
+        height: 55px;
+        font-size: 22px;
+    }
+
+    .campaignCard h3 {
+        font-size: 20px;
+    }
+
+    .campaignCard p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+}

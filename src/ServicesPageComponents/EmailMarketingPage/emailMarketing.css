@@ -1,0 +1,64 @@
+.emailContent {
+    background: #111;
+    padding: 180px 8% 80px;
+    text-align: center;
+}
+
+.emailContent h2 {
+    max-width: 500px;
+    margin: 0 auto 35px;
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #fff;
+}
+
+.emailContent h2 span {
+    color: #D4A13B;
+}
+
+.emailContent p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #d7d7d7;
+    font-size: 18px;
+    line-height: 1.9;
+    text-align: left;
+}
+
+.emailContent strong {
+    color: #D4A13B;
+    font-weight: 700;
+}
+
+@media (max-width:992px) {
+
+    .emailContent {
+        padding: 90px 6%;
+    }
+
+    .emailContent h2 {
+        font-size: 46px;
+    }
+
+    .emailContent p {
+        font-size: 18px;
+        line-height: 1.8;
+    }
+}
+
+@media (max-width:768px) {
+
+    .emailContent {
+        padding: 70px 5%;
+    }
+
+    .emailContent h2 {
+        font-size: 34px;
+    }
+
+    .emailContent p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+}

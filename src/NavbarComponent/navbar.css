@@ -89,6 +89,72 @@
   border: none;
 }
 
+/* Portfolio Dropdown */
+
+.dropdown-menu {
+    background: #1b1b1b!important;
+    border: 1px solid rgba(200,154,66,.2)!important;
+    border-radius: 16px!important;
+    padding: 10px!important;
+    min-width: 280px!important;
+    padding-bottom: 8px!important;
+    transform:translateY(12px);
+}
+
+.dropdown-item {
+    color: #fff!important;
+    padding: 14px 20px!important;
+    transition: .3s!important;
+    font-size: 18px;
+}
+
+.dropdown-item:hover {
+   background-color: #1b1b1b!important;
+    color: #c89a42!important;
+}
+
+/* Dropdown Item States */
+
+.dropdown-item:hover,
+.dropdown-item:focus,
+.dropdown-item:active,
+.dropdown-item.active {
+    background-color: #1b1b1b !important;
+    color: #c89a42 !important;
+}
+
+/* React Router Link Active */
+.dropdown-menu .nav-link.active,
+.dropdown-menu .dropdown-item.active {
+    background-color: #1b1b1b !important;
+    color: #c89a42 !important;
+}
+
+/* Bootstrap active state */
+.dropdown-menu .dropdown-item:active {
+    background-color: #1b1b1b !important;
+    color: #c89a42 !important;
+}
+
+/* Remove blue focus shadow */
+.dropdown-item:focus-visible {
+    outline: none;
+    box-shadow: none !important;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+    transform:translateY(0);
+}
+
+.dropdown-toggle svg {
+    transition: .3s;
+}
+
+.dropdown:hover .dropdown-toggle svg {
+    transform: rotate(180deg);
+}
+
 /* Mobile Menu */
 .offcanvas-start {
   height: 100dvh !important;
@@ -157,6 +223,6 @@
   .btn-contact {
     width: 100%!important;
     text-align: center;
-    margin-top: 5%!important;
+    margin-top: 0!important;
   }
 }

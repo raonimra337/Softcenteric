@@ -1,5 +1,8 @@
 import "./footer.css";
 
+import { Link } from 'react-router-dom'
+import { useState } from "react";
+
 import {
   FaFacebookF,
   FaInstagram,
@@ -8,6 +11,33 @@ import {
 } from "react-icons/fa";
 
 function Footer() {
+  const [email, setEmail] = useState("");
+
+    const handleSubscribe = (e) => {
+      e.preventDefault();
+
+      // Email empty
+      if (!email.trim()) {
+        alert("Please Enter Your Email Address.");
+        return;
+      }
+
+      // Email validation
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      if (!emailRegex.test(email)) {
+        alert("Please Enter a Valid Email Address.");
+        return;
+      }
+
+      // Success
+      alert("Thank's for Subscribing!");
+
+      // Clear input
+      setEmail("");
+    
+    }; 
+
   return (
     <footer className="footer-section">
 
@@ -22,9 +52,14 @@ function Footer() {
             and consulting services for businesses worldwide.
           </p>
 
-          <button className="footer-btn">
-            Get In Touch <FaArrowRight />
-          </button>
+          <Link 
+            to ="/contact"
+            target = "_parent"
+          >
+            <button className="footer-btn">
+              Get In Touch <FaArrowRight />
+            </button>
+          </Link>
         </div>
       </div>
 
@@ -61,10 +96,33 @@ function Footer() {
               <h4>Company</h4>
 
               <ul>
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Solutions</a></li>
-                <li><a href="#">About Us</a></li>
-                <li><a href="#">Contact</a></li>
+                <li>
+                  <Link 
+                    to ="/services"
+                    target="_parent"
+                  >
+                    Services
+                  </Link>
+                </li>
+
+                <li>
+                  <Link 
+                    to ="/about"
+                    target="_parent"
+                  >
+                    About Us
+                  </Link>
+                </li>
+
+                <li>
+                  <Link 
+                    to ="/contact"
+                    target="_parent"
+                  >
+                    Contact Us
+                  </Link>
+                </li>
+                
               </ul>
             </div>
           </div>
@@ -76,9 +134,30 @@ function Footer() {
               <h4>Support</h4>
 
               <ul>
-                <li><a href="#">FAQs</a></li>
-                <li><a href="#">Privacy Policy</a></li>
-                <li><a href="#">Terms & Conditions</a></li>
+                <li>
+                  <Link 
+                    to="/"
+                  >
+                    FAQs
+                  </Link>
+                </li>
+
+                <li>
+                  <Link 
+                    to="/"
+                  >
+                    Privacy Policy
+                  </Link>
+                </li>
+
+                <li>
+                  <Link 
+                    to="/"
+                  >
+                    Terms & Conditions
+                  </Link>
+                </li>
+
               </ul>
             </div>
           </div>
@@ -90,13 +169,18 @@ function Footer() {
               <h4>Stay Updated</h4>
 
               <div className="newsletter-box">
-                <input
-                  type="email"
-                  placeholder="Enter your email"
-                />
+                <form onSubmit={handleSubscribe}>
+                  <input
+                    type="email"
+                    placeholder="Enter Your Email Address"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                  />
 
-                <button>Subscribe</button>
+                  <button type="submit">Subscribe</button>
+                </form>
               </div>
+
             </div>
           </div>
 
@@ -107,9 +191,27 @@ function Footer() {
         <div className="footer-bottom">
 
           <div className="social-icons">
-            <a href="#"><FaFacebookF /></a>
-            <a href="#"><FaInstagram /></a>
-            <a href="#"><FaLinkedinIn /></a>
+            <Link 
+              to="https://www.facebook.com/softcenteric/"
+              target="_blank"
+            >
+              <FaFacebookF />
+            </Link>
+
+            <Link 
+              to="https://www.instagram.com/softcenteric/"
+              target="_blank"
+            >
+              <FaInstagram />
+            </Link>
+
+            <Link 
+              to="https://www.linkedin.com/company/softcentric/"
+              target="_blank"
+            >
+              <FaLinkedinIn />
+            </Link>
+
           </div>
 
           <p>

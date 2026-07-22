@@ -1,0 +1,126 @@
+
+#video {
+    padding: 0;
+    margin: 0;
+    background: #0B0B0B;
+    padding: 150px 0 50px;
+    position: relative;
+    overflow: hidden;
+}
+/* Glow */
+#video::before {
+    content: "";
+    position: absolute;
+    width: 750px;
+    height: 750px;
+    background: radial-gradient(circle,
+            rgba(212, 161, 59, 0.15),
+            transparent 70%);
+
+    top: -350px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.video-content {
+    text-align: center;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 8px 14px;
+    border: 1px solid rgba(212, 161, 59, 0.45);
+    border-radius: 50px;
+    color: #D4A13B;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+.video-content h1 {
+    max-width: 800px;
+    margin: 0 auto 45px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.video-content h1 span {
+    color: #D4A13B;
+}
+
+.video-content p {
+    max-width: 800px;
+    margin: 0 auto 30px;
+    color: #d5d5d5;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.video-content strong {
+    color: #D4A13B;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+
+    .video-content {
+        padding: 120px 6% 90px;
+    }
+
+    .video-content h1 {
+        font-size: 50px;
+    }
+
+    .video-content p {
+        font-size: 20px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .video-content {
+        padding: 100px 30px 70px;
+        max-width: 450px;
+        margin: auto;
+    }
+
+    .video-content h1 {
+        font-size: 25px;
+        text-align: start;
+    }
+
+    .video-content p {
+        font-size: 15px;
+        line-height: 1.8;
+        text-align: start;
+        
+    }
+
+    .hero-tag {
+        padding: 10px 24px;
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+    #video{
+        padding: 10px 0px;
+        
+    }
+}
+
+@media (max-width: 480px) {
+
+    .video-content h1 {
+        font-size: 30px;
+    }
+
+    .video-content p {
+        font-size: 16px;
+    }
+    
+}

@@ -1,35 +1,61 @@
+import { useRef, useState } from "react";
+import emailjs from "@emailjs/browser";
 import "./contact.css";
 
+import { Link } from 'react-router-dom'
+import { FaPhoneAlt, FaEnvelope } from "react-icons/fa";
+
 function ContactPage() {
+  const form = useRef();
+
+  const [loading, setLoading] = useState(false);
+
   const offices = [
     {
       country: "Pakistan",
       address: "Lahore, Pakistan",
       phone: "+92 42 99031000",
+      email: "info@softcenteric.com",
       icon: "src/assets/location-icons/pakistan.png",
     },
-    // {
-    //   country: "UAE",
-    //   address: "Dubai, United Arab Emirates",
-    //   phone: "+971 55 1234567",
-    //   icon: "src/assets/location-icons/uae.png",
-    // },
-    // {
-    //   country: "Saudi Arabia",
-    //   address: "Riyadh, Saudi Arabia",
-    //   phone: "+966 50 1234567",
-    //   icon: "src/assets/location-icons/saudi.png",
-    // },
   ];
+
+  const sendEmail = (e) => {
+    e.preventDefault();
+
+    setLoading(true);
+
+    emailjs
+      .sendForm(
+        "service_z4u0shv",
+        "template_itb1ww5",
+        form.current,
+        "eKsuK59kAgi5XC837"
+      )
+      .then(
+        () => {
+          alert("Message sent successfully!");
+
+          form.current.reset();
+
+          setLoading(false);
+        },
+        (error) => {
+          console.log(error);
+
+          alert("Failed to send message.");
+
+          setLoading(false);
+        }
+      );
+  };
 
   return (
     <section className="contact-page">
-
       {/* Hero Section */}
       <section className="contact-hero">
         <div className="container">
           <div className="row align-items-center">
-
             {/* Left */}
             <div className="col-lg-5">
               <span className="contact-badge">
@@ -42,51 +68,80 @@ function ContactPage() {
               </h1>
 
               <p>
-                Have an idea or project? Reach out to SoftCenteric and
-                let's transform your vision into scalable digital solutions.
+                Have an idea or project? Reach out to SoftCenteric and let's
+                transform your vision into scalable digital solutions.
               </p>
-
-              {/* <button className="download-btn">
-                Download Brochure
-              </button> */}
             </div>
 
             {/* Right */}
             <div className="col-lg-7">
-              <form className="contact-form">
 
+              <form
+                ref={form}
+                onSubmit={sendEmail}
+                className="contact-form"
+              >
                 <div className="row">
+
                   <div className="col-md-6">
-                    <input type="text" placeholder="Full Name" />
+                    <input
+                      type="text"
+                      name="from_name"
+                      placeholder="Full Name"
+                      className="text-capitalize"
+                      required
+                    />
                   </div>
 
                   <div className="col-md-6">
-                    <input type="email" placeholder="Email Address" />
+                    <input
+                      type="email"
+                      name="from_email"
+                      placeholder="Email Address"
+                      required
+                    />
                   </div>
 
                   <div className="col-md-6">
-                    <input type="text" placeholder="Phone Number" />
+                    <input
+                      type="text"
+                      name="phone"
+                      placeholder="Phone Number"
+                    />
                   </div>
 
                   <div className="col-md-6">
-                    <input type="text" placeholder="Subject" />
+                    <input
+                      type="text"
+                      name="subject"
+                      placeholder="Subject"
+                      className="text-capitalize"
+                    />
                   </div>
 
                   <div className="col-12">
                     <textarea
                       rows="5"
+                      name="message"
                       placeholder="Your Message"
+                      className="text-capitalize"
+                      required
                     ></textarea>
                   </div>
+
                 </div>
 
-                <button className="submit-btn">
-                  Send Message
+                <button
+                  type="submit"
+                  className="submit-btn"
+                  disabled={loading}
+                >
+                  {loading ? "Sending..." : "Send Message"}
                 </button>
 
               </form>
-            </div>
 
+            </div>
           </div>
         </div>
       </section>
@@ -114,7 +169,24 @@ function ContactPage() {
 
                   <p>{office.address}</p>
 
-                  <span>{office.phone}</span>
+                  <Link
+                    to={`tel:${office.phone.replace(/\s/g, "")}`}
+                    className="office-link"
+                  >
+                    <FaPhoneAlt />
+                    {office.phone}
+                  </Link>
+
+                  <br />
+
+                  <Link
+                    to={`mailto:${office.email}`}
+                    className="office-link"
+                    id="office-email"
+                  >
+                    <FaEnvelope className="me-1" />
+                    {office.email}
+                  </Link>
 
                 </div>
               </div>
@@ -133,7 +205,6 @@ function ContactPage() {
           loading="lazy"
         ></iframe>
       </section>
-
     </section>
   );
 }

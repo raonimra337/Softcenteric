@@ -1,0 +1,121 @@
+:root {
+    --primary: #0c0a0a;
+    --secondary: #D4A13B;
+    --white: #fff;
+    --text: #d5d5d5;
+}
+
+.smm-hero {
+    background: var(--primary);
+    padding: 140px 0 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Golden Glow */
+
+.smm-hero::before {
+    content: "";
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle,
+            rgba(212, 161, 59, .12),
+            transparent 70%);
+    top: -320px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.smm-hero .container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.smm-hero-content {
+    text-align: center;
+}
+
+.hero-tag {
+
+    display: inline-block;
+    padding: 8px 18px;
+    border: 1px solid rgba(212, 161, 59, .35);
+    border-radius: 40px;
+    color: var(--secondary);
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight:500;
+    margin-bottom: 25px;
+}
+
+.smm-hero-content h1 {
+
+    color: var(--white);
+    font-size: 45px;
+    line-height: 1.15;
+    font-weight: 800;
+    margin-bottom: 30px;
+    padding: 0px 120px;
+}
+
+.smm-hero-content h1 span {
+    color: var(--secondary);
+}
+
+.smm-hero-content p {
+
+    max-width: 750px;
+    margin: 0 auto 28px;
+    color: var(--text);
+    font-size: 20px;
+    line-height: 1.7;
+    font-weight: 400;
+}
+
+.smm-hero-content strong {
+    color: var(--white);
+}
+
+@media(max-width:992px) {
+
+    .smm-hero {
+        padding: 120px 0 90px;
+    }
+
+    .smm-hero-content h1 {
+        font-size: 48px;
+    }
+
+    .smm-hero-content p {
+        font-size: 18px;
+        text-align: start;
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .smm-hero-content h1 {
+        font-size: 23px;
+        padding: 0;
+    }
+
+    .smm-hero-content p {
+        font-size: 16px;
+        line-height: 1.6;
+        text-align: start;
+    }
+
+    .hero-tag {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+    .smm-hero {
+    padding: 130px 15px 30px;
+}
+
+}

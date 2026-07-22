@@ -1,10 +1,10 @@
 import "./collaboration.css";
+import { Link } from 'react-router-dom'
 
 import {
   FaUsers,
   FaCalendarAlt,
   FaDollarSign,
-  FaArrowRight,
 } from "react-icons/fa";
 
 import c1 from "../assets/HomePage-Images/c1.jpg";
@@ -55,7 +55,7 @@ function HomeCollaboration() {
             Collaboration That Fits You
           </span>
 
-          <h2 className="collaboration-title pt-5 pb-3">
+          <h2 className="collaboration-title pt-4 pb-2">
             Collaboration Models <span>Built for Success</span>
           </h2>
 
@@ -93,9 +93,14 @@ function HomeCollaboration() {
                     ))}
                   </ul>
 
-                  <button className="collaboration-arrow">
-                    <FaArrowRight />
-                  </button>
+                  <Link 
+                    to="/contact"
+                    target="_parent"
+                  >
+                    <button className="collaboration-btn rounded-5 fw-semibold">  
+                      Get in Touch     
+                    </button>
+                  </Link>
 
                 </div>
               </div>

@@ -1,24 +1,31 @@
 import "./whychoose.css";
 
+import {
+  FiCpu,
+  FiUsers,
+  FiAward,
+  FiLayers,
+} from "react-icons/fi";
+
 const features = [
   {
     title: "Innovation Driven",
-    icon: "💡",
+    icon: <FiCpu />,
     desc: "We harness cutting-edge technologies to craft scalable, future-ready solutions.",
   },
   {
     title: "Client Focused",
-    icon: "🤝",
+    icon: <FiUsers />,
     desc: "Our approach emphasizes transparency, collaboration, and lasting partnerships.",
   },
   {
     title: "Expert Team",
-    icon: "🧠",
+    icon: <FiAward />,
     desc: "Skilled engineers, designers, and strategists ensure exceptional outcomes.",
   },
   {
     title: "End-to-End Solutions",
-    icon: "🚀",
+    icon: <FiLayers />,
     desc: "From ideation to deployment, we support your business every step of the way.",
   },
 ];
@@ -56,7 +63,7 @@ export default function WhyChoose() {
 
           <div className="work-card" key={index}>
 
-            <div className="card-body pt-4 pb-4 p-2">
+            <div className="card-body p-4">
 
               <div className="icon">
                 {item.icon}

@@ -37,20 +37,6 @@
   line-height: 1.8;
 }
 
-/* .download-btn {
-  padding: 12px 30px;
-  border: 1px solid #c89b4a;
-  color: #c89b4a;
-  background: transparent;
-  border-radius: 30px;
-  transition: .3s;
-}
-
-.download-btn:hover {
-  background: #c89b4a;
-  color: #fff;
-} */
-
 /* FORM */
 
 .contact-form {
@@ -67,7 +53,7 @@
   background: transparent;
   border: none;
   border-bottom: 1px solid rgba(255,255,255,.3);
-  padding: 15px 0;
+  padding: 15px 20px;
   color: #fff;
 }
 
@@ -81,6 +67,26 @@
   outline: none;
   border-color: #c89b4a;
 }
+
+/* Remove Chrome Autofill Blue Background */
+.contact-form input:-webkit-autofill,
+.contact-form input:-webkit-autofill:hover,
+.contact-form input:-webkit-autofill:focus,
+.contact-form textarea:-webkit-autofill,
+.contact-form textarea:-webkit-autofill:hover,
+.contact-form textarea:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px rgba(255,255,255,0.05) inset !important;
+  box-shadow: 0 0 0 1000px rgba(255,255,255,0.05) inset !important;
+
+  -webkit-text-fill-color: #ffffff !important;
+  color: #ffffff !important;
+
+  border-bottom: 1px solid #c89b4a !important;
+
+  caret-color: #ffffff;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
 
 .submit-btn {
   background: #c89b4a;
@@ -108,7 +114,7 @@
 
 .section-title h2 {
   font-size: 45px;
-  color: #081426;
+  color: #1a1c1f;
   font-weight: 700;
 }
 
@@ -136,17 +142,40 @@
 }
 
 .office-card h4 {
-  color: #081426;
+  color: #17191d;
   font-weight: 700;
 }
 
 .office-card p {
-  color: #666;
+  color: #585858;
 }
 
 .office-card span {
-  color: #c89b4a;
+  color: #ab883e;
   font-weight: 600;
+}
+
+.office-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #d39e35;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.office-link svg {
+  font-size: 17px;
+  color: #a06c0a;
+}
+
+.office-link:hover {
+  color: #b88933;
+}
+
+#office-email:hover{
+  text-decoration: underline!important;
 }
 
 /* MAP */
