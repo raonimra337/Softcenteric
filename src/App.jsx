@@ -63,6 +63,7 @@ function App() {
           element={<EmailMarketing />} 
         />
 
+
         <Route path="/industries" element={<IndustriesPage />} />
         <Route path="/team" element={<TeamPage />} />
 
